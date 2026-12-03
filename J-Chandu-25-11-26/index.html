@@ -1,13 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050b18">
 
-<title>Gautam Kumar Jha | Market Education</title>
-<meta name="description" content="Explore stock market concepts, chart reading and financial awareness with Gautam Kumar Jha.">
-<meta name="theme-color" content="#100e0b">
+<title>Gokul Chhabra | Dil Se Trader</title>
 
 <!-- Meta Pixel Code -->
 <script>
@@ -19,392 +17,360 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-
-fbq('init', '4765087473722992');
+fbq('init', '2149292703124967');
 fbq('track', 'PageView');
 </script>
-
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=4765087473722992&ev=PageView&noscript=1"
-/>
-</noscript>
 <!-- End Meta Pixel Code -->
 
 <style>
-:root{
-  --bg:#100e0b;
-  --gold:#f4ce82;
-  --white:#fffaf0;
-  --muted:#b7ad9c;
-  --line:#ffffff20;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
-*{box-sizing:border-box}
-html{min-height:100%;background:var(--bg)}
+
 body{
-  min-height:100vh;
-  min-height:100dvh;
-  margin:0;
-  overflow-x:hidden;
-  font-family:Arial,system-ui,sans-serif;
-  background:
-    radial-gradient(circle at 50% 0%,#48351e,transparent 55%),
-    var(--bg);
-  color:var(--white);
+    font-family:Arial,Helvetica,sans-serif;
+    background:
+    radial-gradient(circle at 50% 0%,#123d7955,transparent 45%),
+    radial-gradient(circle at 100% 100%,#005eff25,transparent 40%),
+    #050b18;
+    color:#ffffff;
+    min-height:100vh;
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:14px;
 }
-.page{
-  width:100%;
-  max-width:492px;
-  min-height:100vh;
-  min-height:100svh;
-  margin:auto;
-  padding:
-    max(12px,env(safe-area-inset-top))
-    max(16px,env(safe-area-inset-right))
-    max(12px,env(safe-area-inset-bottom))
-    max(16px,env(safe-area-inset-left));
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
+
 .card{
-  width:100%;
-  padding:clamp(14px,4vh,25px) 20px;
-  border:1px solid #f4ce8233;
-  border-radius:26px;
-  background:
-    radial-gradient(circle at 50% 0%,#f4ce8214,transparent 45%),
-    linear-gradient(160deg,#252019,#141210);
-  box-shadow:0 20px 60px #0007;
-  display:flex;
-  flex-direction:column;
-  gap:clamp(10px,2.5vh,18px);
-  text-align:center;
+    width:100%;
+    max-width:420px;
+    padding:24px 20px 18px;
+    border-radius:28px;
+    text-align:center;
+    background:linear-gradient(150deg,#14243c,#091322 75%);
+    border:1px solid #29456a;
+    box-shadow:0 20px 65px #0008;
 }
-.profile{
-  width:94px;height:94px;margin:0 auto;padding:4px;flex-shrink:0;
-  border-radius:50%;
-  background:linear-gradient(145deg,#fff0b9,#a87832);
-  box-shadow:0 0 25px #f4ce8233;
+
+.logo{
+    width:100px;
+    height:100px;
+    margin:0 auto 13px;
+    border:3px solid #439cff;
+    border-radius:50%;
+    overflow:hidden;
+    background:#142e50;
+    box-shadow:0 0 28px #2684ff66;
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
-.profile-inner{
-  width:100%;height:100%;overflow:hidden;border-radius:50%;
-  background:#252018;display:grid;place-items:center;
-  color:var(--gold);font-size:28px;font-weight:900;
+
+.logo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
 }
-.profile-inner img{
-  width:100%;height:100%;object-fit:cover;display:block
+
+.fallback{
+    font-size:30px;
+    font-weight:900;
+    color:#8ac8ff;
 }
-.eyebrow{
-  align-self:center;padding:7px 13px;border:1px solid #f4ce8233;
-  border-radius:30px;background:#f4ce820b;color:var(--gold);
-  font-size:10px;font-weight:800;letter-spacing:1.3px;
+
+.tag{
+    display:inline-block;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.8px;
+    color:#82c2ff;
+    background:#2185ff15;
+    border:1px solid #2185ff35;
+    padding:7px 13px;
+    border-radius:30px;
+    margin-bottom:12px;
 }
+
 h1{
-  margin:0;font-size:clamp(26px,7.5vw,35px);
-  line-height:1.1;font-weight:900;letter-spacing:-.8px
+    font-size:clamp(25px,7vw,34px);
+    font-weight:900;
+    letter-spacing:-1px;
+    line-height:1.12;
 }
-h1 span{color:var(--gold)}
+
+.brand{
+    color:#62b2ff;
+    font-size:25px;
+    font-weight:900;
+    margin-top:5px;
+}
+
+.line{
+    height:3px;
+    width:55px;
+    background:#399aff;
+    border-radius:10px;
+    margin:15px auto;
+}
+
 .headline{
-  margin:0;font-size:clamp(17px,4.8vw,21px);
-  font-weight:800;line-height:1.3
+    font-size:21px;
+    font-weight:800;
+    line-height:1.3;
 }
+
 .description{
-  margin:-8px 0 0;color:var(--muted);
-  font-size:13px;line-height:1.6
+    font-size:13px;
+    line-height:1.55;
+    color:#b6c6da;
+    margin:9px 0 17px;
 }
-.topics{
-  display:flex;flex-wrap:wrap;justify-content:center;gap:7px
+
+.features{
+    display:grid;
+    gap:8px;
+    text-align:left;
+    margin-bottom:19px;
 }
-.topic{
-  display:flex;align-items:center;gap:6px;padding:9px 10px;
-  border:1px solid var(--line);border-radius:9px;background:#ffffff05;
-  color:#e7ddcb;font-size:10px;font-weight:700;
+
+.feature{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    padding:10px 12px;
+    background:#ffffff05;
+    border:1px solid #ffffff10;
+    border-radius:11px;
+    font-size:13px;
+    font-weight:600;
 }
-.topic svg{
-  width:14px;height:14px;stroke:var(--gold);fill:none;
-  stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round
+
+.check{
+    color:#76c2ff;
+    background:#208cff20;
+    width:23px;
+    height:23px;
+    flex-shrink:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    font-weight:bold;
 }
-.cta-area{padding:5px 0}
+
 .cta{
-  display:flex;align-items:center;justify-content:center;gap:9px;
-  width:100%;min-height:58px;padding:12px 8px;border-radius:14px;
-  background:linear-gradient(110deg,#ffe4a6,#d7a550);
-  color:#211707;text-decoration:none;
-  font-size:clamp(11px,3.7vw,16px);
-  font-weight:900;white-space:nowrap;
-  box-shadow:0 0 0 5px #f4ce8210,0 8px 30px #e8b65c35;
-  -webkit-tap-highlight-color:transparent;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    width:100%;
+    padding:17px 8px;
+    background:linear-gradient(110deg,#0874ed,#39aaff);
+    color:#ffffff;
+    text-decoration:none;
+    border-radius:13px;
+    font-size:clamp(12px,3.7vw,16px);
+    font-weight:900;
+    white-space:nowrap;
+    box-shadow:0 6px 25px #168aff55;
+    -webkit-tap-highlight-color:transparent;
 }
+
+.cta:active{
+    transform:scale(.98);
+}
+
 .cta svg{
-  width:22px;height:22px;flex-shrink:0;fill:currentColor
+    width:22px;
+    height:22px;
+    flex-shrink:0;
+    fill:white;
 }
-.cta:focus-visible,.legal-link:focus-visible{
-  outline:2px solid white;outline-offset:4px
+
+.timer{
+    font-size:12px;
+    color:#a8c7eb;
+    margin-top:14px;
 }
-.countdown{
-  margin:12px 0 0;color:var(--gold);
-  font-size:11px;font-weight:700;line-height:1.45
+
+#count{
+    color:#65b8ff;
+    font-weight:900;
 }
-.footer{padding-top:12px;border-top:1px solid var(--line)}
+
+.progress{
+    width:100%;
+    height:3px;
+    background:#ffffff12;
+    border-radius:10px;
+    overflow:hidden;
+    margin:10px 0 13px;
+}
+
+.progress-bar{
+    width:100%;
+    height:100%;
+    background:linear-gradient(90deg,#1269ff,#75d0ff);
+    animation:countdown 5s linear forwards;
+}
+
+@keyframes countdown{
+    from{width:100%}
+    to{width:0%}
+}
+
 .disclaimer{
-  margin:0;color:#a99e8d;font-size:10px;line-height:1.5
+    color:#94a6bd;
+    font-size:10px;
+    line-height:1.5;
 }
-.legal-links{
-  margin-top:9px;display:flex;justify-content:center;gap:14px
+
+@media(max-height:740px){
+    .card{padding:16px 15px 13px}
+    .logo{width:78px;height:78px;margin-bottom:9px}
+    .tag{margin-bottom:8px;padding:5px 10px}
+    .line{margin:10px auto}
+    .brand{font-size:22px}
+    .headline{font-size:18px}
+    .description{font-size:12px;margin:7px 0 11px}
+    .features{gap:5px;margin-bottom:12px}
+    .feature{padding:7px 10px;font-size:12px}
+    .cta{padding:14px 8px}
+    .timer{margin-top:10px}
+    .progress{margin:7px 0 9px}
 }
-.legal-link{
-  padding:2px 0;border:0;background:none;color:#d6c6a9;
-  font:inherit;font-size:10px;text-decoration:underline;cursor:pointer
+
+@media(max-height:600px){
+    .logo{width:60px;height:60px}
+    .card{padding:12px}
+    h1{font-size:24px}
+    .brand{font-size:20px}
+    .feature{padding:5px 8px}
+    .line{margin:7px auto}
+    .description{margin:5px 0 8px}
 }
-dialog{
-  width:min(92vw,480px);max-height:80dvh;padding:22px;
-  border:1px solid #f4ce824d;border-radius:18px;
-  background:#1b1813;color:var(--white);box-shadow:0 20px 60px #0009;
-}
-dialog::backdrop{background:#000a}
-dialog h2{margin:0 0 12px;color:var(--gold);font-size:20px}
-dialog p{color:#ddd2c0;font-size:13px;line-height:1.6}
-.dialog-close{
-  padding:10px 16px;border:0;border-radius:9px;
-  background:var(--gold);color:#211707;font-weight:800;cursor:pointer;
-}
-@media(max-height:700px){
-  .card{padding:14px 15px;gap:10px}
-  .profile{width:72px;height:72px}
-  .cta{min-height:52px}
-  .description{font-size:12px;line-height:1.4}
-  .footer{padding-top:8px}
-}
-@media(max-height:500px){
-  .card{padding:10px;gap:7px}
-  .profile{width:48px;height:48px}
-  .profile-inner{font-size:18px}
-  h1{font-size:23px}
-  .eyebrow{padding:5px 9px;font-size:9px}
-  .headline{font-size:15px}
-  .description{margin:0;font-size:11px}
-  .topic{padding:6px 8px;font-size:9px}
-  .cta{min-height:44px}
-  .countdown{margin-top:7px}
-  .disclaimer{font-size:9px}
-  .footer{padding-top:5px}
-}
-@media(max-width:320px){
-  .card{padding-left:12px;padding-right:12px}
-  .cta{font-size:10px;gap:6px}
-  .cta svg{width:19px;height:19px}
+
+@media(prefers-reduced-motion:reduce){
+    .progress-bar{animation:none}
 }
 </style>
 </head>
 
 <body>
 
-<main class="page">
-<section class="card" aria-label="Gautam Kumar Jha stock market education">
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2149292703124967&ev=PageView&noscript=1"/>
+</noscript>
 
-<div class="profile">
-<div class="profile-inner">
-<img
-src="https://github.com/itssky72001-ui/Gautam2/releases/download/Gautam2/Gautam.jha.jpg"
-alt="Gautam Kumar Jha"
-onerror="this.parentElement.textContent='GJ';"
->
-</div>
-</div>
+<main class="card">
 
-<div class="eyebrow">FREE EDUCATIONAL COMMUNITY</div>
+    <div class="logo">
+        <img src="gokul.jpg" alt="Gokul Chhabra"
+        onerror="this.parentElement.innerHTML='<span class=fallback>GC</span>'">
+    </div>
 
-<h1>GAUTAM KUMAR <span>JHA</span></h1>
+    <div class="tag">STOCK MARKET EDUCATION</div>
 
-<p class="headline">Learn. Understand. Stay Informed.</p>
+    <h1>GOKUL CHHABRA</h1>
 
-<p class="description">
-Explore stock market fundamentals, chart reading
-and financial awareness through educational content.
-</p>
+    <div class="brand">Dil Se Trader 🔵</div>
 
-<div class="topics">
+    <div class="line"></div>
 
-<div class="topic">
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M3 3v18h18M7 15l4-4 4 3 5-7"/>
-</svg>
-Market Concepts
-</div>
+    <div class="headline">
+        Learn. Understand. Grow Your Market Knowledge.
+    </div>
 
-<div class="topic">
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M6 3v18M3 8h6v8H3zM18 3v18M15 6h6v7h-6z"/>
-</svg>
-Chart Learning
-</div>
+    <p class="description">
+        Explore stock market fundamentals, technical analysis,
+        market concepts and financial awareness through
+        educational content.
+    </p>
 
-<div class="topic">
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/>
-<path d="m8 12 3 3 5-6"/>
-</svg>
-Risk Awareness
-</div>
+    <div class="features">
 
-</div>
+        <div class="feature">
+            <span class="check">✓</span>
+            Market Learning & Educational Updates
+        </div>
 
-<div class="cta-area">
+        <div class="feature">
+            <span class="check">✓</span>
+            Technical Analysis & Market Concepts
+        </div>
 
-<a class="cta" id="join"
-href="https://t.me/+JzsNuvyN2EdlYmNl"
-target="_blank"
-rel="noopener noreferrer">
+        <div class="feature">
+            <span class="check">✓</span>
+            Beginner-Friendly Learning Community
+        </div>
 
-<svg viewBox="0 0 24 24" aria-hidden="true">
-<path d="M21.8 3.2 2.6 10.6c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.8.8.5 0 .8-.2 1.1-.5l2.7-2.6 5 3.7c.9.5 1.5.2 1.7-.9l3.2-15.1c.3-1.3-.5-2-1.9-1.7ZM9.2 13.4l10.2-6.5c.5-.3.9-.1.5.3l-8.3 7.6-.3 3.5z"/>
-</svg>
+    </div>
 
-JOIN FREE TELEGRAM CHANNEL
-</a>
+    <a class="cta"
+       href="https://t.me/+gqZhIHO1FJRkNDU9"
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="trackSubscribe()">
 
-<p class="countdown" id="countdown" aria-live="polite">
-Telegram par auto-redirect 10 seconds mein
-</p>
+        <svg viewBox="0 0 24 24">
+            <path d="M21.8 3.2L2.7 10.6c-1.3.5-1.3 1.2-.2 1.5l4.9 1.5 1.9 5.8c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.5.2 1.7-.8l3.3-15.6c.3-1.3-.5-1.9-1.6-1.5zM9.3 13.3l9.7-6.1c.5-.3.9-.1.5.2l-8 7.3-.3 3.4-1.9-4.8z"/>
+        </svg>
 
-</div>
+        JOIN FREE TELEGRAM CHANNEL
 
-<footer class="footer">
+    </a>
 
-<p class="disclaimer">
-Educational purposes only. Not financial advice.
-Market participation involves risk. No guaranteed returns.
-</p>
+    <div class="timer">
+        Redirecting to Telegram in
+        <span id="count">5</span> seconds...
+    </div>
 
-<nav class="legal-links" aria-label="Legal information">
-<button class="legal-link" type="button" data-dialog="privacy">
-Privacy Policy
-</button>
-<button class="legal-link" type="button" data-dialog="terms">
-Terms
-</button>
-</nav>
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
 
-</footer>
-</section>
+    <p class="disclaimer">
+        Disclaimer: Content is for educational and informational
+        purposes only. No investment recommendations or guaranteed
+        returns. Financial markets involve risk.
+    </p>
+
 </main>
 
-<dialog id="privacy">
-<h2>Privacy Policy</h2>
-<p>
-This page uses Meta Pixel to measure page visits and actions such as
-clicking the Telegram button or using the automatic redirect. Meta may
-receive browser, device, and interaction data according to its own
-privacy terms. This page does not ask you to submit personal information.
-</p>
-<p>
-The Telegram link opens an external service. Its privacy practices are
-governed by Telegram. You can manage cookies and tracking through your
-browser settings.
-</p>
-<button class="dialog-close" type="button">Close</button>
-</dialog>
-
-<dialog id="terms">
-<h2>Terms</h2>
-<p>
-All content on this page and in the linked community is for education
-and general information only. It is not investment, trading, legal, or
-tax advice, and it is not a recommendation to buy or sell any security.
-</p>
-<p>
-Market participation involves risk, including possible loss. No result
-or return is promised. Make independent decisions and consult a
-qualified professional where appropriate. Telegram is an external
-service and has its own terms.
-</p>
-<button class="dialog-close" type="button">Close</button>
-</dialog>
-
 <script>
-(function(){
-"use strict";
 
-const PIXEL_ID = "4765087473722992";
-const TELEGRAM_URL = "https://t.me/+JzsNuvyN2EdlYmNl";
+const telegramLink = "https://t.me/+gqZhIHO1FJRkNDU9";
 
-const join = document.getElementById("join");
-const countdown = document.getElementById("countdown");
-
-function trackPixel(eventName, params){
-  if(typeof window.fbq === "function"){
-    window.fbq("trackSingle", PIXEL_ID, eventName, params || {});
-  }
+// Subscribe event only on manual CTA click
+function trackSubscribe(){
+    if(typeof fbq === "function"){
+        fbq('track', 'Subscribe');
+    }
 }
 
-// Subscribe event on genuine CTA click.
-join.addEventListener("click", function(event){
-
-  if(!event.isTrusted) return;
-
-  trackPixel("Subscribe", {
-    content_name: "Gautam Kumar Jha",
-    content_category: "Telegram CTA Click"
-  });
-
-  clearInterval(timer);
-  countdown.textContent =
-    "Telegram link opened. Auto-redirect stopped.";
-
-});
-
-// 10-second automatic redirect.
-let secondsLeft = 10;
+// 5-second auto redirect without any tracking event
+const redirectTime = Date.now() + 5000;
 
 const timer = setInterval(function(){
 
-  secondsLeft -= 1;
+    const remaining = Math.max(
+        0,
+        Math.ceil((redirectTime - Date.now()) / 1000)
+    );
 
-  if(secondsLeft > 0){
-    countdown.textContent =
-      "Telegram par auto-redirect " + secondsLeft + " seconds mein";
-    return;
-  }
+    document.getElementById("count").textContent = remaining;
 
-  clearInterval(timer);
+    if(remaining === 0){
+        clearInterval(timer);
+        window.location.replace(telegramLink);
+    }
 
-  countdown.textContent =
-    "Telegram par redirect ho raha hai…";
+}, 100);
 
-  trackPixel("AutoRedirect", {
-    content_name: "Gautam Kumar Jha",
-    content_category: "10 Second Auto Redirect"
-  });
-
-  window.location.assign(TELEGRAM_URL);
-
-}, 1000);
-
-// Privacy Policy and Terms dialogs.
-document.querySelectorAll("[data-dialog]").forEach(function(button){
-
-  button.addEventListener("click", function(){
-
-    const dialog = document.getElementById(button.dataset.dialog);
-
-    if(dialog) dialog.showModal();
-
-  });
-
-});
-
-document.querySelectorAll("dialog .dialog-close").forEach(function(button){
-
-  button.addEventListener("click", function(){
-
-    button.closest("dialog").close();
-
-  });
-
-});
-
-})();
 </script>
 
 </body>
