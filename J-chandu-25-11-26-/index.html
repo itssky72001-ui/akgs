@@ -1,417 +1,331 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="robots" content="index, follow">
-  <title>Gokul Chhabra | Telegram Community</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d17">
+<title>TRADE WITH MUNAF | Stock Market Education</title>
 
-  <!-- Meta Pixel Code -->
-  <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1630777731586048');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 
-  fbq('init', '1630777731586048');
-  fbq('track', 'PageView');
-  </script>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-  <noscript>
-    <img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1630777731586048&ev=PageView&noscript=1"
-    />
-  </noscript>
-  <!-- End Meta Pixel Code -->
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:
+    radial-gradient(ellipse at top,#123d39 0%,transparent 48%),
+    radial-gradient(ellipse at bottom,#142441 0%,transparent 45%),
+    #080d17;
+    color:#ffffff;
+    height:100vh;
+    height:100dvh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px;
+    overflow:hidden;
+}
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+.card{
+    width:100%;
+    max-width:420px;
+    padding:clamp(14px,3vh,26px) 20px;
+    background:linear-gradient(145deg,#142329ee,#0c1422ee);
+    border:1px solid #ffffff20;
+    border-radius:28px;
+    box-shadow:0 20px 60px #00000060;
+    text-align:center;
+}
 
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: #ffffff;
-    }
+.logo{
+    width:clamp(65px,13vh,100px);
+    height:clamp(65px,13vh,100px);
+    margin:0 auto 12px;
+    border-radius:50%;
+    border:3px solid #40efb5;
+    background:#142e2b;
+    box-shadow:0 0 28px #40efb54d;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
 
-    #gokul-premium-page {
-      --blue: #159cff;
-      --dark-blue: #0758a9;
-      font-family: Arial, Helvetica, sans-serif;
-      width: 100%;
-      box-sizing: border-box;
-      padding: 24px 14px;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 50% 5%,
-          rgba(105, 203, 255, 0.38), transparent 55%),
-        linear-gradient(150deg, #f5fcff 0%, #e5f5ff 48%, #f9fdff 100%);
-      border-radius: 22px;
-      position: relative;
-      isolation: isolate;
-      color: #123b60;
-    }
+.logo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
 
-    #gokul-premium-page *,
-    #gokul-premium-page *::before,
-    #gokul-premium-page *::after {
-      box-sizing: border-box;
-    }
+.logo span{
+    font-size:30px;
+    font-weight:900;
+    color:#40efb5;
+}
 
-    #gokul-premium-page .gp-card {
-      width: 100%;
-      max-width: 440px;
-      margin: 0 auto;
-      padding: 30px 19px 26px;
-      text-align: center;
-      position: relative;
-      border: 1px solid rgba(68, 166, 255, 0.30);
-      border-radius: 25px;
-      background: rgba(255, 255, 255, 0.80);
-      box-shadow:
-        0 15px 45px rgba(34, 132, 205, 0.12),
-        inset 0 0 25px rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
+.tagline{
+    font-size:10px;
+    letter-spacing:2px;
+    font-weight:700;
+    color:#40efb5;
+    margin-bottom:10px;
+}
 
-    #gokul-premium-page .gp-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      padding: 9px 15px;
-      margin-bottom: 25px;
-      border: 1px solid #bce5ff;
-      border-radius: 30px;
-      background: #edf9ff;
-      color: #0877c9;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
+h1{
+    font-size:clamp(27px,7.8vw,36px);
+    font-weight:900;
+    line-height:1.08;
+    letter-spacing:-1px;
+}
 
-    #gokul-premium-page .gp-badge-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #14b8ff;
-      box-shadow: 0 0 10px #14b8ff;
-    }
+h1 span{
+    display:block;
+    color:#40efb5;
+}
 
-    #gokul-premium-page .gp-logo-frame {
-      width: 154px;
-      height: 154px;
-      margin: 0 auto 24px;
-      padding: 5px;
-      position: relative;
-      border-radius: 50%;
-      background: conic-gradient(
-        #ff1744,
-        #ff9100,
-        #ffee00,
-        #00e676,
-        #00e5ff,
-        #2979ff,
-        #d500f9,
-        #ff1744
-      );
-      animation: gp-rainbow 5s linear infinite;
-      box-shadow:
-        0 0 13px rgba(0, 153, 255, 0.30),
-        0 0 30px rgba(0, 153, 255, 0.20);
-    }
+.headline{
+    font-size:clamp(16px,4.5vw,20px);
+    font-weight:800;
+    line-height:1.3;
+    margin:14px 0 8px;
+}
 
-    #gokul-premium-page .gp-logo-frame::before {
-      content: "";
-      position: absolute;
-      inset: -8px;
-      border-radius: 50%;
-      background: conic-gradient(
-        #ff1744,
-        #ff9100,
-        #ffee00,
-        #00e676,
-        #00e5ff,
-        #2979ff,
-        #d500f9,
-        #ff1744
-      );
-      filter: blur(12px);
-      opacity: 0.25;
-      z-index: -1;
-    }
+.description{
+    color:#b6c3cf;
+    font-size:13px;
+    line-height:1.5;
+}
 
-    #gokul-premium-page .gp-logo {
-      width: 100%;
-      height: 100%;
-      display: block;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid #ffffff;
-      background: #ffffff;
-      animation: gp-float 4s ease-in-out infinite;
-    }
+.features{
+    display:grid;
+    gap:7px;
+    margin:16px 0;
+    text-align:left;
+}
 
-    #gokul-premium-page .gp-title {
-      margin: 0 0 9px;
-      color: #0758a9;
-      font-size: 27px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      line-height: 1.25;
-    }
+.feature{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 12px;
+    background:#ffffff06;
+    border:1px solid #ffffff0d;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:600;
+}
 
-    #gokul-premium-page .gp-divider {
-      width: 65px;
-      height: 3px;
-      margin: 19px auto;
-      border-radius: 10px;
-      background: linear-gradient(90deg, #35c9ff, #0785f9);
-    }
+.feature i{
+    font-style:normal;
+    color:#40efb5;
+    font-size:15px;
+}
 
-    #gokul-premium-page .gp-subtitle {
-      margin: 0 auto 22px;
-      max-width: 340px;
-      color: #496d89;
-      font-size: 14px;
-      line-height: 1.7;
-    }
+.cta{
+    display:block;
+    width:100%;
+    padding:17px 5px;
+    background:linear-gradient(110deg,#40efb5,#12cfa0);
+    color:#05251c;
+    font-size:clamp(12px,3.8vw,16px);
+    font-weight:900;
+    text-decoration:none;
+    border-radius:12px;
+    white-space:nowrap;
+    box-shadow:0 5px 25px #20e5a540;
+    animation:glow 1.8s infinite;
+}
 
-    #gokul-premium-page .gp-channel-label {
-      margin-bottom: 13px;
-      color: #0877c9;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.2px;
-    }
+.cta:active{
+    transform:scale(.98);
+}
 
-    #gokul-premium-page .gp-button-wrap {
-      width: 100%;
-      animation: gp-float 3.5s ease-in-out infinite;
-    }
+@keyframes glow{
+    0%,100%{box-shadow:0 0 15px #20e5a530}
+    50%{box-shadow:0 0 30px #20e5a570}
+}
 
-    #gokul-premium-page .gp-button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 11px;
-      width: 100%;
-      min-height: 62px;
-      padding: 15px 12px;
-      border-radius: 14px;
-      text-decoration: none !important;
-      background: linear-gradient(135deg, #35c9ff, #0785f9 60%, #0069d9);
-      color: #ffffff !important;
-      font-size: 15px;
-      font-weight: 900;
-      letter-spacing: 0.5px;
-      line-height: 1.4;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
-      transition: transform 0.25s ease, filter 0.25s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
+.timer{
+    margin-top:13px;
+    color:#a8b8c5;
+    font-size:12px;
+}
 
-    #gokul-premium-page .gp-button:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.08);
-      color: #ffffff !important;
-    }
+.timer strong{
+    color:#40efb5;
+    font-size:17px;
+}
 
-    #gokul-premium-page .gp-button:active {
-      transform: scale(0.98);
-    }
+.progress{
+    height:3px;
+    background:#ffffff12;
+    border-radius:10px;
+    overflow:hidden;
+    margin:9px auto 0;
+    width:65%;
+}
 
-    #gokul-premium-page .gp-telegram-icon {
-      width: 25px;
-      height: 25px;
-      flex: 0 0 25px;
-    }
+.progress-bar{
+    width:100%;
+    height:100%;
+    background:#40efb5;
+    animation:countdown 5s linear forwards;
+}
 
-    #gokul-premium-page .gp-note {
-      margin: 14px 0 0;
-      font-size: 11px;
-      color: #67849c;
-      line-height: 1.7;
-    }
+@keyframes countdown{
+    from{width:100%}
+    to{width:0%}
+}
 
-    #gokul-premium-page .gp-footer {
-      margin-top: 24px;
-      padding-top: 17px;
-      border-top: 1px solid #d8edfa;
-      font-size: 10px;
-      font-weight: 700;
-      color: #7190a8;
-      letter-spacing: 1px;
-    }
+.disclaimer{
+    margin-top:14px;
+    padding-top:12px;
+    border-top:1px solid #ffffff12;
+    color:#9baab8;
+    font-size:10px;
+    line-height:1.45;
+}
 
-    #gokul-premium-page .gp-sparkle {
-      position: absolute;
-      color: #40baff;
-      font-size: 19px;
-      pointer-events: none;
-      animation: gp-twinkle 2.5s ease-in-out infinite;
-    }
+@media(max-height:650px){
+    .card{padding:12px 15px}
+    .logo{width:60px;height:60px;margin-bottom:7px}
+    .tagline{margin-bottom:6px}
+    h1{font-size:26px}
+    .headline{margin:8px 0 5px;font-size:16px}
+    .description{font-size:12px}
+    .features{margin:10px 0;gap:5px}
+    .feature{padding:7px 10px;font-size:12px}
+    .cta{padding:13px 5px}
+    .timer{margin-top:8px}
+    .disclaimer{margin-top:8px;padding-top:7px;font-size:9px}
+}
 
-    #gokul-premium-page .gp-sparkle-one {
-      top: 155px;
-      left: 9%;
-    }
-
-    #gokul-premium-page .gp-sparkle-two {
-      top: 205px;
-      right: 9%;
-      animation-delay: 1s;
-    }
-
-    @keyframes gp-rainbow {
-      to {
-        filter: hue-rotate(360deg);
-      }
-    }
-
-    @keyframes gp-float {
-      0%, 100% {
-        transform: translateY(0);
-      }
-      50% {
-        transform: translateY(-5px);
-      }
-    }
-
-    @keyframes gp-twinkle {
-      0%, 100% {
-        opacity: 0.35;
-        transform: scale(0.8);
-      }
-      50% {
-        opacity: 1;
-        transform: scale(1.2);
-      }
-    }
-
-    @media (max-width: 480px) {
-      #gokul-premium-page {
-        padding: 16px 10px;
-        border-radius: 17px;
-      }
-
-      #gokul-premium-page .gp-card {
-        padding: 25px 15px 22px;
-        border-radius: 21px;
-      }
-
-      #gokul-premium-page .gp-logo-frame {
-        width: 140px;
-        height: 140px;
-      }
-
-      #gokul-premium-page .gp-button {
-        min-height: 60px;
-        font-size: 14px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      #gokul-premium-page .gp-logo-frame,
-      #gokul-premium-page .gp-logo-frame::before,
-      #gokul-premium-page .gp-logo,
-      #gokul-premium-page .gp-button-wrap,
-      #gokul-premium-page .gp-sparkle {
-        animation: none;
-      }
-    }
-  </style>
+@media(prefers-reduced-motion:reduce){
+    .cta{animation:none}
+}
+</style>
 </head>
 
 <body>
 
-<div id="gokul-premium-page">
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1630777731586048&ev=PageView&noscript=1"
+/>
+</noscript>
 
-  <div class="gp-card">
+<main class="card">
 
-    <div class="gp-badge">
-      <span class="gp-badge-dot"></span>
-      TELEGRAM COMMUNITY
+    <div class="logo">
+        <img src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg"
+             alt="Trade With Munaf"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+        <span style="display:none">TM</span>
     </div>
 
-    <span class="gp-sparkle gp-sparkle-one">✦</span>
-    <span class="gp-sparkle gp-sparkle-two">✧</span>
-
-    <div class="gp-logo-frame">
-      <img
-        decoding="async"
-        class="gp-logo"
-        src="https://learning-skills.site/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-17-at-09.08.53.jpeg"
-        alt="Gokul Chhabra Logo"
-        loading="eager"
-        onerror="this.style.opacity='0.2';"
-      >
+    <div class="tagline">
+        STOCK MARKET EDUCATION
     </div>
 
-    <h1 class="gp-title">
-      GOKUL CHHABRA
+    <h1>
+        TRADE WITH
+        <span>MUNAF</span>
     </h1>
 
-    <div style="
-      color:#1684d9;
-      font-size:13px;
-      font-weight:800;
-      letter-spacing:1.1px;
-      margin-bottom:15px;
-    ">
-      SEBI Registered RA
+    <div class="headline">
+        Learn the Market.<br>
+        Build Your Knowledge.
     </div>
 
-    <div class="gp-divider"></div>
-
-    <p class="gp-subtitle">
-      Join our Telegram community for market-related
-      educational updates and information.
+    <p class="description">
+        Explore stock market concepts, technical analysis
+        and financial awareness through a dedicated
+        educational community.
     </p>
 
-    <div class="gp-channel-label">
-      JOIN OUR TELEGRAM CHANNEL
+    <div class="features">
+
+        <div class="feature">
+            <i>✓</i>
+            Daily Market Learning & Insights
+        </div>
+
+        <div class="feature">
+            <i>✓</i>
+            Technical Analysis Education
+        </div>
+
+        <div class="feature">
+            <i>✓</i>
+            Beginner-Friendly Market Concepts
+        </div>
+
     </div>
 
-    <div class="gp-button-wrap">
-      <a
-        class="gp-button"
-        href="https://t.me/+gqZhIHO1FJRkNDU9"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Join Gokul Chhabra Telegram Channel for free"
-      >
-        <svg
-          class="gp-telegram-icon"
-          viewBox="0 0 24 24"
-          fill="currentColor"
-          aria-hidden="true"
-        >
-          <path d="M21.5 3.5 18.2 20c-.25 1.17-.91 1.46-1.84.91l-5.1-3.76-2.46 2.37c-.27.27-.5.5-1.02.5l.37-5.2 9.46-8.55c.41-.37-.09-.58-.63-.21L5.3 13.33.25 11.75c-1.1-.34-1.12-1.1.23-1.64L20.2 2.53c.91-.34 1.71.22 1.3.97Z"/>
-        </svg>
+    <a class="cta"
+       href="https://t.me/+gqZhIHO1FJRkNDU9"
+       target="_blank"
+       rel="noopener noreferrer"
+       onclick="if(typeof fbq==='function'){fbq('track','Subscribe');}">
+        JOIN FREE TELEGRAM CHANNEL
+    </a>
 
-        <span>JOIN NOW FOR FREE</span>
-      </a>
+    <div class="timer">
+        Redirecting automatically in
+        <strong id="seconds">5</strong> seconds
     </div>
 
-    <p class="gp-note">
-      Tap the button above to open Telegram.
-    </p>
-
-    <div class="gp-footer">
-      GOKUL CHHABRA · TELEGRAM COMMUNITY
+    <div class="progress">
+        <div class="progress-bar"></div>
     </div>
 
-  </div>
-</div>
+    <div class="disclaimer">
+        For educational and informational purposes only.
+        This community does not provide investment advice
+        or guaranteed returns. Financial markets involve risk.
+    </div>
+
+</main>
+
+<script>
+const telegramLink = "https://t.me/+gqZhIHO1FJRkNDU9";
+const deadline = Date.now() + 5000;
+const secondsElement = document.getElementById("seconds");
+
+function updateTimer(){
+    const remaining = Math.max(
+        0,
+        Math.ceil((deadline - Date.now()) / 1000)
+    );
+
+    secondsElement.textContent = remaining;
+
+    if(remaining === 0){
+        clearInterval(timer);
+        window.location.replace(telegramLink);
+    }
+}
+
+const timer = setInterval(updateTimer, 100);
+</script>
 
 </body>
 </html>
