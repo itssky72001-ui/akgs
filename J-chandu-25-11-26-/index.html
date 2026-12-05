@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d17">
-<title>TRADE WITH MUNAF | Stock Market Education</title>
+<meta name="theme-color" content="#080d12">
+<title>TRADE WITH MUNAAF | Stock Market Education</title>
 
 <!-- Meta Pixel Code -->
 <script>
@@ -16,9 +17,13 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1630777731586048');
+fbq('init', '1866286807986393');
 fbq('track', 'PageView');
 </script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1866286807986393&ev=PageView&noscript=1"/>
+</noscript>
 <!-- End Meta Pixel Code -->
 
 <style>
@@ -28,303 +33,299 @@ fbq('track', 'PageView');
     box-sizing:border-box;
 }
 
-body{
-    font-family:Arial,Helvetica,sans-serif;
-    background:
-    radial-gradient(ellipse at top,#123d39 0%,transparent 48%),
-    radial-gradient(ellipse at bottom,#142441 0%,transparent 45%),
-    #080d17;
-    color:#ffffff;
-    height:100vh;
-    height:100dvh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:12px;
+html,body{
+    width:100%;
+    height:100%;
     overflow:hidden;
 }
 
-.card{
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:#ffffff;
+    background:
+    radial-gradient(ellipse at 15% 10%,rgba(0,209,155,.15),transparent 42%),
+    radial-gradient(ellipse at 90% 90%,rgba(0,117,255,.13),transparent 40%),
+    #080d12;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:12px;
+}
+
+.main{
     width:100%;
-    max-width:420px;
-    padding:clamp(14px,3vh,26px) 20px;
-    background:linear-gradient(145deg,#142329ee,#0c1422ee);
-    border:1px solid #ffffff20;
-    border-radius:28px;
-    box-shadow:0 20px 60px #00000060;
+    max-width:430px;
+    position:relative;
+    padding:25px 23px 20px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:25px;
+    background:linear-gradient(
+       145deg,
+       rgba(25,39,45,.97),
+       rgba(10,17,23,.98)
+    );
+    box-shadow:0 20px 65px rgba(0,0,0,.5);
     text-align:center;
 }
 
+.top-line{
+    width:65px;
+    height:4px;
+    background:linear-gradient(90deg,#00e6a0,#00aaff);
+    border-radius:20px;
+    margin:0 auto 17px;
+}
+
 .logo{
-    width:clamp(65px,13vh,100px);
-    height:clamp(65px,13vh,100px);
-    margin:0 auto 12px;
+    width:88px;
+    height:88px;
     border-radius:50%;
-    border:3px solid #40efb5;
-    background:#142e2b;
-    box-shadow:0 0 28px #40efb54d;
-    overflow:hidden;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.logo img{
-    width:100%;
-    height:100%;
+    border:2px solid #00dda0;
+    padding:3px;
     object-fit:cover;
+    box-shadow:0 0 25px rgba(0,221,160,.3);
+    margin-bottom:13px;
 }
 
-.logo span{
-    font-size:30px;
+.brand{
+    font-size:25px;
     font-weight:900;
-    color:#40efb5;
+    letter-spacing:1.5px;
+    margin-bottom:8px;
 }
 
 .tagline{
     font-size:10px;
-    letter-spacing:2px;
+    letter-spacing:2.5px;
+    color:#00e6a0;
     font-weight:700;
-    color:#40efb5;
+    margin-bottom:19px;
+}
+
+.heading{
+    font-size:24px;
+    line-height:1.22;
+    font-weight:800;
     margin-bottom:10px;
 }
 
-h1{
-    font-size:clamp(27px,7.8vw,36px);
-    font-weight:900;
-    line-height:1.08;
-    letter-spacing:-1px;
-}
-
-h1 span{
-    display:block;
-    color:#40efb5;
-}
-
-.headline{
-    font-size:clamp(16px,4.5vw,20px);
-    font-weight:800;
-    line-height:1.3;
-    margin:14px 0 8px;
+.heading span{
+    color:#00e6a0;
 }
 
 .description{
-    color:#b6c3cf;
+    color:#aebdc3;
     font-size:13px;
-    line-height:1.5;
+    line-height:1.6;
+    margin-bottom:19px;
 }
 
 .features{
-    display:grid;
-    gap:7px;
-    margin:16px 0;
     text-align:left;
+    padding:13px 14px;
+    border:1px solid rgba(255,255,255,.09);
+    border-radius:14px;
+    background:rgba(255,255,255,.035);
+    margin-bottom:18px;
 }
 
 .feature{
     display:flex;
     align-items:center;
-    gap:10px;
-    padding:10px 12px;
-    background:#ffffff06;
-    border:1px solid #ffffff0d;
-    border-radius:10px;
-    font-size:13px;
-    font-weight:600;
+    gap:11px;
+    padding:7px 0;
+    font-size:12px;
+    color:#e3eeee;
 }
 
-.feature i{
-    font-style:normal;
-    color:#40efb5;
-    font-size:15px;
+.feature-icon{
+    width:25px;
+    height:25px;
+    border-radius:8px;
+    background:rgba(0,230,160,.12);
+    color:#00e6a0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+    font-size:13px;
 }
 
 .cta{
-    display:block;
     width:100%;
-    padding:17px 5px;
-    background:linear-gradient(110deg,#40efb5,#12cfa0);
-    color:#05251c;
-    font-size:clamp(12px,3.8vw,16px);
-    font-weight:900;
-    text-decoration:none;
+    min-height:53px;
+    border:0;
     border-radius:12px;
-    white-space:nowrap;
-    box-shadow:0 5px 25px #20e5a540;
-    animation:glow 1.8s infinite;
+    background:linear-gradient(100deg,#00d995,#00b9a0);
+    color:#04140e;
+    font-size:14px;
+    font-weight:900;
+    letter-spacing:.4px;
+    cursor:pointer;
+    box-shadow:0 7px 24px rgba(0,220,155,.22);
+    transition:transform .15s;
 }
 
 .cta:active{
     transform:scale(.98);
 }
 
-@keyframes glow{
-    0%,100%{box-shadow:0 0 15px #20e5a530}
-    50%{box-shadow:0 0 30px #20e5a570}
+.redirect{
+    font-size:11px;
+    color:#a4b5b5;
+    margin-top:15px;
 }
 
-.timer{
-    margin-top:13px;
-    color:#a8b8c5;
-    font-size:12px;
+.redirect strong{
+    color:#00e6a0;
+    font-size:15px;
 }
 
-.timer strong{
-    color:#40efb5;
-    font-size:17px;
+.footer{
+    font-size:9px;
+    line-height:1.5;
+    color:#7f9095;
+    margin-top:16px;
 }
 
-.progress{
-    height:3px;
-    background:#ffffff12;
-    border-radius:10px;
-    overflow:hidden;
-    margin:9px auto 0;
-    width:65%;
-}
-
-.progress-bar{
-    width:100%;
-    height:100%;
-    background:#40efb5;
-    animation:countdown 5s linear forwards;
-}
-
-@keyframes countdown{
-    from{width:100%}
-    to{width:0%}
-}
-
-.disclaimer{
-    margin-top:14px;
-    padding-top:12px;
-    border-top:1px solid #ffffff12;
-    color:#9baab8;
-    font-size:10px;
-    line-height:1.45;
-}
-
-@media(max-height:650px){
-    .card{padding:12px 15px}
-    .logo{width:60px;height:60px;margin-bottom:7px}
-    .tagline{margin-bottom:6px}
-    h1{font-size:26px}
-    .headline{margin:8px 0 5px;font-size:16px}
-    .description{font-size:12px}
-    .features{margin:10px 0;gap:5px}
-    .feature{padding:7px 10px;font-size:12px}
-    .cta{padding:13px 5px}
-    .timer{margin-top:8px}
-    .disclaimer{margin-top:8px;padding-top:7px;font-size:9px}
-}
-
-@media(prefers-reduced-motion:reduce){
-    .cta{animation:none}
+@media(max-height:700px){
+    .main{
+        padding:15px 19px 13px;
+    }
+    .logo{
+        width:65px;
+        height:65px;
+        margin-bottom:8px;
+    }
+    .tagline{
+        margin-bottom:11px;
+    }
+    .heading{
+        font-size:21px;
+        margin-bottom:7px;
+    }
+    .description{
+        margin-bottom:10px;
+    }
+    .features{
+        padding:8px 12px;
+        margin-bottom:11px;
+    }
+    .feature{
+        padding:5px 0;
+    }
+    .footer{
+        margin-top:10px;
+    }
+    .redirect{
+        margin-top:10px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1630777731586048&ev=PageView&noscript=1"
-/>
-</noscript>
+<main class="main">
 
-<main class="card">
+    <div class="top-line"></div>
 
-    <div class="logo">
-        <img src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg"
-             alt="Trade With Munaf"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-        <span style="display:none">TM</span>
-    </div>
+    <!-- LOGO IMAGE: Replace the URL below with your logo image URL -->
+    <img
+        class="logo"
+        src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg"
+        alt="Trade With Munaaf Logo"
+        onerror="this.style.display='none'"
+    >
 
-    <div class="tagline">
-        STOCK MARKET EDUCATION
-    </div>
+    <div class="brand">TRADE WITH MUNAAF</div>
 
-    <h1>
-        TRADE WITH
-        <span>MUNAF</span>
+    <div class="tagline">LEARN • UNDERSTAND • GROW</div>
+
+    <h1 class="heading">
+        Explore The World Of
+        <span>Stock Market Education</span>
     </h1>
 
-    <div class="headline">
-        Learn the Market.<br>
-        Build Your Knowledge.
-    </div>
-
     <p class="description">
-        Explore stock market concepts, technical analysis
-        and financial awareness through a dedicated
-        educational community.
+        Join a dedicated educational community focused on
+        market concepts, trading basics, technical analysis
+        and financial awareness.
     </p>
 
     <div class="features">
 
         <div class="feature">
-            <i>✓</i>
-            Daily Market Learning & Insights
+            <span class="feature-icon">✓</span>
+            <span>Daily Market Updates & Insights</span>
         </div>
 
         <div class="feature">
-            <i>✓</i>
-            Technical Analysis Education
+            <span class="feature-icon">✓</span>
+            <span>Educational Learning Content</span>
         </div>
 
         <div class="feature">
-            <i>✓</i>
-            Beginner-Friendly Market Concepts
+            <span class="feature-icon">✓</span>
+            <span>Beginner-Friendly Market Explanations</span>
+        </div>
+
+        <div class="feature">
+            <span class="feature-icon">✓</span>
+            <span>Financial Knowledge & Community Support</span>
         </div>
 
     </div>
 
-    <a class="cta"
-       href="https://t.me/+gqZhIHO1FJRkNDU9"
-       target="_blank"
-       rel="noopener noreferrer"
-       onclick="if(typeof fbq==='function'){fbq('track','Subscribe');}">
-        JOIN FREE TELEGRAM CHANNEL
-    </a>
+    <button class="cta" id="joinBtn">
+        JOIN FREE TELEGRAM CHANNEL →
+    </button>
 
-    <div class="timer">
-        Redirecting automatically in
-        <strong id="seconds">5</strong> seconds
+    <div class="redirect">
+        Redirecting in <strong id="countdown">5</strong> seconds
     </div>
 
-    <div class="progress">
-        <div class="progress-bar"></div>
-    </div>
-
-    <div class="disclaimer">
-        For educational and informational purposes only.
-        This community does not provide investment advice
-        or guaranteed returns. Financial markets involve risk.
+    <div class="footer">
+        Educational Purpose Only. Market investments involve
+        risk. Please understand the risks before making
+        financial decisions. No financial advice or guaranteed returns.
     </div>
 
 </main>
 
 <script>
 const telegramLink = "https://t.me/+gqZhIHO1FJRkNDU9";
-const deadline = Date.now() + 5000;
-const secondsElement = document.getElementById("seconds");
 
-function updateTimer(){
-    const remaining = Math.max(
-        0,
-        Math.ceil((deadline - Date.now()) / 1000)
-    );
+let seconds = 5;
 
-    secondsElement.textContent = remaining;
+const countdown = document.getElementById("countdown");
 
-    if(remaining === 0){
+// Auto redirect: No Subscribe event on automatic redirect.
+const timer = setInterval(function(){
+
+    seconds--;
+
+    countdown.textContent = seconds;
+
+    if(seconds <= 0){
         clearInterval(timer);
         window.location.replace(telegramLink);
     }
-}
 
-const timer = setInterval(updateTimer, 100);
+},1000);
+
+
+// Subscribe event ONLY on CTA button click.
+document.getElementById("joinBtn").addEventListener("click",function(){
+
+    if(typeof fbq === "function"){
+        fbq('track','Subscribe');
+    }
+
+    // Immediate Telegram navigation.
+    window.location.href = telegramLink;
+
+});
 </script>
 
 </body>
