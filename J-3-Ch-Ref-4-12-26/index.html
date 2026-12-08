@@ -4,10 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d17">
-<title>TRADE WITH MUNAF</title>
+<meta name="theme-color" content="#080D18">
 
-<!-- Meta Pixel Code -->
+<title>Trade With Munaf | Trading Learning Community</title>
+<meta name="description" content="Join Trade With Munaf for stock market education, technical analysis and market updates.">
+
+<!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -15,283 +17,314 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1816344859670334');
-fbq('track', 'PageView');
+
+fbq('init','1816344859670334');
+fbq('track','PageView');
 </script>
-<!-- End Meta Pixel Code -->
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1816344859670334&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL -->
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 
 body{
-font-family:Arial,Helvetica,sans-serif;
-background:
-radial-gradient(ellipse at top,#123d39 0%,transparent 48%),
-radial-gradient(ellipse at bottom,#142441 0%,transparent 45%),
-#080d17;
+font-family:Arial,"Noto Sans Telugu",sans-serif;
+background:#080D18;
 color:#fff;
-height:100vh;
-height:100dvh;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:12px;
+min-height:100vh;
+min-height:100svh;
 overflow:hidden;
 }
 
-.card{
+.page{
 width:100%;
-max-width:420px;
-padding:clamp(14px,3vh,26px) 20px;
-background:linear-gradient(145deg,#142329ee,#0c1422ee);
-border:1px solid #ffffff20;
-border-radius:28px;
-box-shadow:0 20px 60px #00000060;
+min-height:100vh;
+min-height:100svh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:15px;
+position:relative;
+isolation:isolate;
+}
+
+.page:before{
+content:"";
+position:absolute;
+width:320px;height:320px;
+background:#155BC5;
+filter:blur(130px);
+opacity:.22;
+top:-170px;right:-130px;
+z-index:-1;
+}
+
+.page:after{
+content:"";
+position:absolute;
+width:280px;height:280px;
+background:#B58A3C;
+filter:blur(130px);
+opacity:.12;
+bottom:-160px;left:-130px;
+z-index:-1;
+}
+
+.content{
+width:100%;
+max-width:430px;
 text-align:center;
 }
 
 .logo{
-width:clamp(65px,13vh,100px);
-height:clamp(65px,13vh,100px);
-margin:0 auto 12px;
-border-radius:50%;
-border:3px solid #40efb5;
-background:#142e2b;
-box-shadow:0 0 28px #40efb54d;
+width:70px;
+height:70px;
+margin:0 auto 11px;
+border-radius:18px;
+border:1px solid #DDBB77;
+background:#17243A;
 overflow:hidden;
 display:flex;
 align-items:center;
 justify-content:center;
 }
 
-.logo img{width:100%;height:100%;object-fit:cover}
-.logo span{font-size:30px;font-weight:900;color:#40efb5}
+.logo img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
 
-.tagline{
-font-size:10px;
-letter-spacing:2px;
-font-weight:700;
-color:#40efb5;
-margin-bottom:10px;
+.brand{
+font-size:12px;
+font-weight:800;
+letter-spacing:3px;
+color:#E8C780;
+margin-bottom:17px;
+}
+
+.tag{
+display:inline-block;
+font-size:9px;
+letter-spacing:1.5px;
+color:#9FC5FF;
+border:1px solid #294B7B;
+border-radius:30px;
+padding:8px 12px;
+margin-bottom:15px;
 }
 
 h1{
-font-size:clamp(27px,7.8vw,36px);
-font-weight:900;
+font-size:clamp(34px,9vw,46px);
 line-height:1.08;
-letter-spacing:-1px;
+letter-spacing:-1.5px;
+font-weight:900;
+margin-bottom:13px;
 }
 
-h1 span{display:block;color:#40efb5}
+h1 span{color:#E8C780}
 
-.headline{
-font-size:clamp(16px,4.5vw,20px);
+.telugu-title{
+font-size:20px;
+line-height:1.4;
 font-weight:800;
-line-height:1.3;
-margin:14px 0 8px;
+color:#E8C780;
+margin-bottom:12px;
 }
 
 .description{
-color:#b6c3cf;
-font-size:13px;
-line-height:1.6;
+font-size:12px;
+line-height:1.65;
+color:#AAB7CA;
+max-width:380px;
+margin:0 auto 17px;
 }
 
 .features{
 display:grid;
-gap:7px;
-margin:16px 0;
-text-align:left;
+grid-template-columns:1fr 1fr;
+gap:8px;
+margin-bottom:19px;
 }
 
 .feature{
+background:rgba(255,255,255,.045);
+border:1px solid rgba(255,255,255,.11);
+border-radius:8px;
+padding:11px 5px;
+font-size:11px;
+color:#E5ECF7;
+}
+
+.feature span{
+color:#E8C780;
+margin-right:5px;
+}
+
+.join-btn{
+width:100%;
+min-height:52px;
 display:flex;
 align-items:center;
-gap:10px;
-padding:10px 12px;
-background:#ffffff06;
-border:1px solid #ffffff0d;
-border-radius:10px;
-font-size:13px;
-font-weight:600;
-}
-
-.feature i{
-font-style:normal;
-color:#40efb5;
-font-size:15px;
-}
-
-.cta{
-display:block;
-width:100%;
-padding:17px 5px;
-background:linear-gradient(110deg,#40efb5,#12cfa0);
-color:#05251c;
-font-size:clamp(12px,3.8vw,16px);
+justify-content:center;
+gap:9px;
+padding:13px 8px;
+border-radius:8px;
+background:linear-gradient(100deg,#347FF5,#1554C5);
+color:#fff;
+font-size:12px;
 font-weight:900;
+letter-spacing:.5px;
 text-decoration:none;
-border-radius:12px;
-white-space:nowrap;
-box-shadow:0 5px 25px #20e5a540;
-animation:glow 1.8s infinite;
+box-shadow:0 8px 25px rgba(35,105,238,.25);
 }
 
-@keyframes glow{
-0%,100%{box-shadow:0 0 15px #20e5a530}
-50%{box-shadow:0 0 30px #20e5a570}
+.join-btn svg{
+width:19px;
+height:19px;
+fill:currentColor;
+flex-shrink:0;
 }
 
-.timer{margin-top:13px;color:#a8b8c5;font-size:12px}
-.timer strong{color:#40efb5;font-size:17px}
-
-.progress{
-height:3px;
-background:#ffffff12;
-border-radius:10px;
-overflow:hidden;
-margin:9px auto 0;
-width:65%;
+.join-btn:focus-visible{
+outline:2px solid #E8C780;
+outline-offset:4px;
 }
 
-.progress-bar{
-width:100%;
-height:100%;
-background:#40efb5;
-animation:countdown 5s linear forwards;
+.note{
+font-size:9px;
+color:#8795AA;
+margin-top:11px;
+letter-spacing:.5px;
 }
 
-@keyframes countdown{
-from{width:100%}
-to{width:0%}
+.footer{
+margin-top:18px;
+padding-top:12px;
+border-top:1px solid rgba(255,255,255,.12);
+font-size:9px;
+color:#8290A6;
+line-height:1.7;
 }
+
+.footer strong{color:#E8C780}
 
 .disclaimer{
-margin-top:14px;
-padding-top:12px;
-border-top:1px solid #ffffff12;
-color:#9baab8;
-font-size:10px;
-line-height:1.45;
+font-size:9px;
+color:#77859B;
+margin-top:8px;
+line-height:1.5;
 }
 
-@media(max-height:650px){
-.card{padding:12px 15px}
-.logo{width:60px;height:60px;margin-bottom:7px}
-.tagline{margin-bottom:6px}
-h1{font-size:26px}
-.headline{margin:8px 0 5px;font-size:16px}
-.description{font-size:12px}
-.features{margin:10px 0;gap:5px}
-.feature{padding:7px 10px;font-size:12px}
-.cta{padding:13px 5px}
-.timer{margin-top:8px}
-.disclaimer{margin-top:8px;padding-top:7px;font-size:9px}
+@media(max-height:680px){
+.content{transform:scale(.86)}
+}
+
+@media(max-height:570px){
+.content{transform:scale(.75)}
+}
+
+@media(max-width:350px){
+.page{padding:12px}
+h1{font-size:33px}
+.telugu-title{font-size:17px}
+.description{font-size:11px}
 }
 
 @media(prefers-reduced-motion:reduce){
-.cta{animation:none}
+*{scroll-behavior:auto}
 }
 </style>
 </head>
 
 <body>
 
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1816344859670334&ev=PageView&noscript=1"/>
-</noscript>
+<main class="page">
+<div class="content">
 
-<main class="card">
-
+<!-- YOUR LOGO IMAGE URL -->
 <div class="logo">
-<img src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg" alt="Trade With Munaf"
-onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
-<span style="display:none">TM</span>
+<img src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg"
+alt="Trade With Munaf Logo">
 </div>
 
-<div class="tagline">STOCK MARKET EDUCATION</div>
+<div class="brand">TRADE WITH MUNAF</div>
+
+<div class="tag">YOUR MARKET LEARNING COMMUNITY</div>
 
 <h1>
-TRADE WITH
-<span>MUNAF</span>
+LEARN THE<br>
+MARKET. <span>BUILD</span><br>
+YOUR KNOWLEDGE.
 </h1>
 
-<div class="headline">
-Learn the Market.<br>
-Market Knowledge పెంచుకోండి.
+<div class="telugu-title">
+మార్కెట్ గురించి నేర్చుకోండి • జ్ఞానాన్ని పెంచుకోండి
 </div>
 
 <p class="description">
-Explore stock market concepts, technical analysis
-and financial awareness.
-Stock Market basics నుంచి advanced concepts వరకు
-తెలుసుకోండి through educational learning.
+Explore technical analysis, chart reading and market updates through educational content.
+<br><br>
+టెక్నికల్ అనాలిసిస్, చార్ట్ రీడింగ్ మరియు మార్కెట్ అప్‌డేట్స్ గురించి సులభంగా నేర్చుకోండి.
 </p>
 
 <div class="features">
 
 <div class="feature">
-<i>✓</i>
-Daily Market Learning & Updates
+<span>✦</span>Technical Analysis
 </div>
 
 <div class="feature">
-<i>✓</i>
-Technical Analysis Education
+<span>✦</span>మార్కెట్ అప్‌డేట్స్
 </div>
 
 <div class="feature">
-<i>✓</i>
-Beginner Friendly Learning Content
+<span>✦</span>Chart Learning
+</div>
+
+<div class="feature">
+<span>✦</span>రిస్క్ అవగాహన
 </div>
 
 </div>
 
-<a class="cta"
+<a class="join-btn"
 href="https://t.me/+tO62OtGqJ_03MmFl"
 target="_blank"
 rel="noopener noreferrer"
 onclick="if(typeof fbq==='function'){fbq('track','Subscribe');}">
+
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path d="M21.8 3.2 18.6 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6 13.5 1 12c-1.1-.3-1.1-1 .2-1.5L20.5 3c.9-.3 1.7.2 1.3.2z"/>
+</svg>
+
 JOIN FREE TELEGRAM CHANNEL
 </a>
 
-<div class="timer">
-Redirecting automatically in
-<strong id="seconds">5</strong> seconds
+<div class="note">
+ఉచితంగా చేరండి • FREE ACCESS • LEARN TOGETHER
 </div>
 
-<div class="progress">
-<div class="progress-bar"></div>
+<div class="footer">
+<strong>TRADE WITH MUNAF</strong><br>
+Learn • Analyse • Improve | నేర్చుకోండి • అభివృద్ధి చెందండి
 </div>
 
 <div class="disclaimer">
-ఈ సమాచారం Educational Purpose కోసం మాత్రమే.
-This community does not provide investment advice
-or guaranteed returns. Market investments involve risk.
+Educational content only. Trading involves market risks.
+<br>
+ఇది విద్యా ప్రయోజనాల కోసం మాత్రమే. ట్రేడింగ్‌లో మార్కెట్ రిస్క్ ఉంటుంది.
 </div>
 
+</div>
 </main>
-
-<script>
-const telegramLink="https://t.me/+tO62OtGqJ_03MmFl";
-const deadline=Date.now()+5000;
-const secondsElement=document.getElementById("seconds");
-
-function updateTimer(){
-const remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));
-secondsElement.textContent=remaining;
-
-if(remaining===0){
-clearInterval(timer);
-window.location.replace(telegramLink);
-}
-}
-
-const timer=setInterval(updateTimer,100);
-</script>
 
 </body>
 </html>
