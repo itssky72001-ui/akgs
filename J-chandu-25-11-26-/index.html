@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -296,13 +296,12 @@ scroll-behavior:auto;
 <main class="page">
 <div class="content">
 
-<!-- LOGO IMAGE URL: REPLACE BELOW -->
+<!-- LOGO IMAGE -->
 <div class="top">
 
 <div class="logo">
 <img
-src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg
-"
+src="https://github.com/itssky72001-ui/Munaf/releases/download/munaf/munaf.1.jpg"
 alt="Trade With Munaaf Official Logo">
 </div>
 
@@ -362,7 +361,7 @@ class="join-btn"
 href="https://t.me/+gqZhIHO1FJRkNDU9"
 target="_blank"
 rel="noopener noreferrer"
-onclick="if(typeof fbq==='function'){fbq('track','Subscribe');}"
+onclick="trackSubscribeOnce()"
 >
 
 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -386,5 +385,25 @@ Educational Content Only • Trading Involves Market Risk<br>
 </div>
 </main>
 
+<!-- SUBSCRIBE EVENT: ONCE PER PAGE LOAD -->
+<script>
+let subscribeFired = false;
+
+function trackSubscribeOnce(){
+
+    if(subscribeFired){
+        return;
+    }
+
+    subscribeFired = true;
+
+    if(typeof fbq === 'function'){
+        fbq('track', 'Subscribe');
+    }
+
+}
+</script>
+
 </body>
 </html>
+```
