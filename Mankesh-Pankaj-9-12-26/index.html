@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071321">
-<title>Pankaj Bhardwaj | WAY2LAABH</title>
+<meta name="theme-color" content="#080d0b">
+<title>Pankaj Bhardwaj | Market Learning Community</title>
 
 <!-- Meta Pixel Code -->
 <script>
@@ -34,264 +34,283 @@ src="https://www.facebook.com/tr?id=1155131050745535&ev=PageView&noscript=1"/>
 }
 
 :root {
-  --bg:#071321;
-  --cyan:#48e5df;
-  --gold:#e9c77b;
-  --white:#f5f8ff;
-  --muted:#a2b2c4;
+  --bg:#080d0b;
+  --panel:#111a15;
+  --green:#b5e6a3;
+  --gold:#d9bd83;
+  --white:#f5f3e9;
+  --muted:#9ca99f;
 }
 
 body {
   min-height:100vh;
-  font-family:Arial,Helvetica,sans-serif;
   background:
-    radial-gradient(ellipse at 85% 15%,rgba(33,183,189,.18),transparent 36%),
-    radial-gradient(ellipse at 5% 90%,rgba(202,155,75,.12),transparent 35%),
+    radial-gradient(ellipse at 90% 5%,rgba(100,160,105,.17),transparent 38%),
+    radial-gradient(ellipse at 0% 100%,rgba(183,146,87,.10),transparent 35%),
     var(--bg);
   color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
   display:flex;
-  justify-content:center;
   align-items:center;
-  padding:20px;
-  overflow-x:hidden;
+  justify-content:center;
+  padding:18px;
 }
 
-.page {
+.wrapper {
   width:100%;
-  max-width:470px;
+  max-width:460px;
   position:relative;
 }
 
-.top-line {
+/* Header */
+
+.header {
   display:flex;
-  align-items:center;
   justify-content:space-between;
-  margin-bottom:22px;
+  align-items:center;
+  margin-bottom:19px;
 }
 
 .brand {
-  font-size:12px;
-  letter-spacing:2px;
+  font-size:11px;
   font-weight:800;
+  letter-spacing:2.5px;
   color:var(--gold);
 }
 
-.live {
+.status {
   display:flex;
   align-items:center;
   gap:7px;
-  color:#a7d9d4;
-  font-size:10px;
+  font-size:9px;
+  color:var(--green);
   letter-spacing:1px;
 }
 
-.dot {
-  height:7px;
+.status-dot {
   width:7px;
-  background:var(--cyan);
+  height:7px;
   border-radius:50%;
-  box-shadow:0 0 10px var(--cyan);
+  background:var(--green);
+  box-shadow:0 0 9px var(--green);
 }
 
-.hero {
+/* Main Panel */
+
+.main {
+  background:linear-gradient(155deg,#17241c,#0e1712 65%,#111a14);
+  border:1px solid rgba(217,189,131,.23);
+  border-radius:17px;
+  padding:23px 21px 21px;
   position:relative;
-  border-top:1px solid rgba(72,229,223,.4);
-  border-bottom:1px solid rgba(233,199,123,.35);
-  padding:27px 22px 25px;
-  background:linear-gradient(145deg,rgba(20,49,66,.88),rgba(8,21,36,.95));
   overflow:hidden;
 }
 
-.hero:before {
-  content:"WAY2";
+.main:after {
+  content:"";
   position:absolute;
-  right:-13px;
-  top:35px;
-  font-size:90px;
-  font-weight:900;
-  letter-spacing:-8px;
-  color:rgba(255,255,255,.025);
+  width:180px;
+  height:180px;
+  border:1px solid rgba(181,230,163,.08);
+  border-radius:50%;
+  right:-95px;
+  top:-80px;
+  box-shadow:0 0 0 20px rgba(181,230,163,.025),
+             0 0 0 40px rgba(181,230,163,.02);
   pointer-events:none;
 }
+
+/* Profile */
 
 .profile {
   display:flex;
   align-items:center;
-  gap:15px;
-  margin-bottom:25px;
+  gap:13px;
   position:relative;
+  z-index:1;
 }
 
-.logo {
-  height:76px;
-  width:76px;
-  border-radius:50%;
-  border:2px solid var(--gold);
-  padding:3px;
-  background:#102b3a;
+.profile-image {
+  width:68px;
+  height:68px;
   flex-shrink:0;
+  padding:3px;
+  border:1px solid var(--gold);
+  border-radius:50%;
+  background:#24392b;
   overflow:hidden;
 }
 
-.logo img {
+.profile-image img {
   width:100%;
   height:100%;
-  border-radius:50%;
   object-fit:cover;
+  border-radius:50%;
 }
 
-.logo-placeholder {
+.profile-fallback {
   width:100%;
   height:100%;
-  display:flex;
-  justify-content:center;
+  display:none;
   align-items:center;
-  border-radius:50%;
+  justify-content:center;
   color:var(--gold);
-  font-size:25px;
+  font-size:22px;
   font-weight:900;
+  border-radius:50%;
 }
 
 .profile-name {
-  font-size:17px;
-  font-weight:800;
-  line-height:1.35;
+  font-size:19px;
+  font-weight:900;
+  letter-spacing:-.5px;
 }
 
-.profile-tag {
-  font-size:10px;
-  color:var(--cyan);
+.profile-label {
+  color:var(--green);
+  font-size:9px;
   letter-spacing:2px;
-  margin-top:6px;
+  margin-top:7px;
 }
 
-.eyebrow {
-  color:var(--gold);
+/* Headline */
+
+.intro {
+  margin-top:29px;
+  position:relative;
+  z-index:1;
+}
+
+.kicker {
   font-size:10px;
-  font-weight:700;
   letter-spacing:3px;
-  margin-bottom:12px;
+  color:var(--gold);
+  font-weight:700;
+  margin-bottom:13px;
 }
 
 h1 {
-  font-size:36px;
+  font-size:37px;
   line-height:1.08;
-  letter-spacing:-1.6px;
+  letter-spacing:-1.8px;
   font-weight:900;
-  max-width:390px;
 }
 
 h1 span {
-  color:var(--cyan);
+  display:block;
+  color:var(--green);
 }
 
 .description {
-  font-size:13px;
+  font-size:12px;
+  line-height:1.75;
   color:var(--muted);
-  line-height:1.7;
-  margin-top:15px;
-  max-width:360px;
+  margin-top:14px;
+  max-width:350px;
 }
 
-.divider {
-  height:1px;
-  background:linear-gradient(90deg,var(--cyan),rgba(255,255,255,.05));
-  margin:22px 0;
+/* Learning Section */
+
+.learning {
+  margin-top:24px;
+  padding:17px 0;
+  border-top:1px solid rgba(217,189,131,.23);
+  border-bottom:1px solid rgba(217,189,131,.23);
+  position:relative;
+  z-index:1;
 }
 
-.section-label {
-  font-size:10px;
+.learning-heading {
   color:var(--gold);
+  font-size:9px;
   letter-spacing:2px;
-  font-weight:700;
+  font-weight:800;
   margin-bottom:15px;
 }
 
-.learning-list {
+.learning-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:13px 10px;
+  gap:15px 12px;
 }
 
-.learning-item {
+.item {
   display:flex;
   align-items:center;
   gap:9px;
-  font-size:12px;
-  color:#d9e5ed;
+  font-size:11px;
+  color:#e0e8dc;
 }
 
-.check {
-  width:19px;
-  height:19px;
-  border:1px solid rgba(72,229,223,.45);
-  color:var(--cyan);
+.item-icon {
+  width:25px;
+  height:25px;
+  flex-shrink:0;
   display:flex;
   align-items:center;
   justify-content:center;
-  border-radius:5px;
-  font-size:11px;
-  flex-shrink:0;
+  color:var(--green);
+  border:1px solid rgba(181,230,163,.25);
+  border-radius:7px;
+  font-size:12px;
 }
+
+/* Bottom CTA */
 
 .bottom {
-  padding:20px 0 0;
+  position:relative;
+  z-index:1;
+  margin-top:20px;
 }
 
-.community {
+.bottom-heading {
   display:flex;
-  align-items:center;
   justify-content:space-between;
-  margin-bottom:16px;
+  align-items:center;
+  margin-bottom:14px;
 }
 
-.community-title {
-  font-size:12px;
-  font-weight:700;
+.bottom-heading strong {
+  font-size:13px;
 }
 
-.community-sub {
-  font-size:10px;
-  color:var(--muted);
-  margin-top:5px;
-}
-
-.free {
-  font-size:10px;
-  color:var(--cyan);
-  border:1px solid rgba(72,229,223,.4);
-  padding:7px 11px;
+.free-tag {
+  color:var(--green);
+  border:1px solid rgba(181,230,163,.35);
   border-radius:30px;
+  padding:6px 10px;
+  font-size:9px;
   letter-spacing:1px;
 }
 
 .cta {
-  display:block;
   width:100%;
-  padding:18px 14px;
-  border-radius:5px;
-  background:linear-gradient(100deg,#48e5df,#a4f1d9);
-  color:#071b26;
-  font-size:14px;
-  font-weight:900;
-  letter-spacing:1px;
-  text-align:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  padding:17px 12px;
+  border-radius:7px;
+  background:linear-gradient(105deg,#b5e6a3,#d9e8bd);
+  color:#102016;
   text-decoration:none;
-  box-shadow:0 8px 25px rgba(72,229,223,.17);
-  transition:.2s ease;
+  font-size:13px;
+  font-weight:900;
+  letter-spacing:.8px;
+  box-shadow:0 7px 22px rgba(181,230,163,.13);
+  transition:.2s;
 }
 
 .cta:hover {
+  box-shadow:0 8px 28px rgba(181,230,163,.25);
   transform:translateY(-2px);
-  box-shadow:0 10px 30px rgba(72,229,223,.3);
 }
 
 .timer {
   text-align:center;
-  color:var(--muted);
   font-size:10px;
-  margin-top:13px;
-  letter-spacing:.5px;
+  color:var(--muted);
+  margin-top:12px;
 }
 
 .timer span {
@@ -302,149 +321,214 @@ h1 span {
 .disclaimer {
   text-align:center;
   font-size:9px;
-  color:#728497;
-  line-height:1.6;
+  line-height:1.65;
+  color:#829187;
   margin-top:17px;
 }
 
 .footer {
   text-align:center;
-  color:#607589;
+  color:#69796e;
   font-size:9px;
-  letter-spacing:1px;
+  letter-spacing:1.5px;
   margin-top:14px;
 }
 
+/* Responsive */
+
 @media(max-width:380px) {
-  body {padding:13px;}
-  .hero {padding:22px 17px;}
-  h1 {font-size:31px;}
-  .logo {width:65px;height:65px;}
-  .profile-name {font-size:15px;}
-  .learning-item {font-size:11px;}
+  body {
+    padding:12px;
+  }
+
+  .main {
+    padding:19px 16px;
+  }
+
+  h1 {
+    font-size:32px;
+  }
+
+  .profile-name {
+    font-size:17px;
+  }
+
+  .item {
+    font-size:10px;
+  }
 }
 
-@media(min-height:800px) {
-  .page {transform:translateY(-5px);}
+@media(max-height:700px) {
+  body {
+    align-items:flex-start;
+  }
+
+  .wrapper {
+    margin:auto 0;
+  }
+
+  .main {
+    padding-top:17px;
+    padding-bottom:16px;
+  }
+
+  .intro {
+    margin-top:19px;
+  }
+
+  h1 {
+    font-size:32px;
+  }
+
+  .learning {
+    margin-top:17px;
+    padding:13px 0;
+  }
+
+  .bottom {
+    margin-top:15px;
+  }
+
+  .disclaimer {
+    margin-top:12px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<main class="page">
+<main class="wrapper">
 
-  <div class="top-line">
-    <div class="brand">WAY2LAABH</div>
-    <div class="live">
-      <span class="dot"></span>
-      EDUCATIONAL COMMUNITY
+  <header class="header">
+    <div class="brand">PB / MARKET EDUCATION</div>
+    <div class="status">
+      <span class="status-dot"></span>
+      LEARNING COMMUNITY
     </div>
-  </div>
+  </header>
 
-  <section class="hero">
+  <section class="main">
 
     <div class="profile">
-      <div class="logo">
-        <!-- REPLACE IMAGE URL BELOW WITH YOUR LOGO IMAGE LINK -->
+
+      <div class="profile-image">
+
+        <!-- ADD YOUR LOGO IMAGE LINK HERE -->
         <img
           src="https://github.com/itssky72001-ui/Pankajb/releases/download/pankaj/images.1.jpg
-          "
-          alt="Pankaj Bhardwaj Logo"
+"
+          alt="Pankaj Bhardwaj"
           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
         >
-        <div class="logo-placeholder" style="display:none;">PB</div>
+
+        <div class="profile-fallback">PB</div>
+
       </div>
 
       <div>
         <div class="profile-name">PANKAJ BHARDWAJ</div>
-        <div class="profile-tag">WAY2LAABH COMMUNITY</div>
+        <div class="profile-label">MARKET LEARNING COMMUNITY</div>
       </div>
+
     </div>
 
-    <div class="eyebrow">LEARN • UNDERSTAND • GROW</div>
+    <div class="intro">
 
-    <h1>
-      Understand The Market.
-      <span>Build Your Knowledge.</span>
-    </h1>
+      <div class="kicker">KNOWLEDGE IS YOUR FOUNDATION</div>
 
-    <p class="description">
-      Explore stock market concepts, technical analysis,
-      chart reading and trading education through a
-      dedicated learning community.
-    </p>
+      <h1>
+        Learn The
+        <span>Language Of</span>
+        The Markets.
+      </h1>
 
-    <div class="divider"></div>
+      <p class="description">
+        A dedicated space to explore financial markets,
+        understand trading concepts and develop a better
+        understanding of market behaviour through educational content.
+      </p>
 
-    <div class="section-label">WHAT YOU CAN EXPLORE</div>
-
-    <div class="learning-list">
-      <div class="learning-item">
-        <span class="check">✓</span>
-        Market Concepts
-      </div>
-      <div class="learning-item">
-        <span class="check">✓</span>
-        Technical Analysis
-      </div>
-      <div class="learning-item">
-        <span class="check">✓</span>
-        Chart Reading
-      </div>
-      <div class="learning-item">
-        <span class="check">✓</span>
-        Market Updates
-      </div>
-      <div class="learning-item">
-        <span class="check">✓</span>
-        Risk Awareness
-      </div>
-      <div class="learning-item">
-        <span class="check">✓</span>
-        Learning Support
-      </div>
     </div>
 
-  </section>
+    <section class="learning">
 
-  <section class="bottom">
-
-    <div class="community">
-      <div>
-        <div class="community-title">Join The Learning Community</div>
-        <div class="community-sub">Educational content for market learners</div>
+      <div class="learning-heading">
+        EXPLORE OUR LEARNING TOPICS
       </div>
-      <div class="free">FREE ACCESS</div>
-    </div>
 
-    <a
-      href="https://t.me/+UJ3Mup9g011iMjY1"
-      class="cta"
-      id="joinBtn"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      JOIN FREE TELEGRAM CHANNEL →
-    </a>
+      <div class="learning-grid">
 
-    <div class="timer">
-      Redirecting to Telegram in <span id="countdown">6</span> seconds
-    </div>
+        <div class="item">
+          <span class="item-icon">↗</span>
+          Market Concepts
+        </div>
+
+        <div class="item">
+          <span class="item-icon">⌁</span>
+          Chart Analysis
+        </div>
+
+        <div class="item">
+          <span class="item-icon">◈</span>
+          Technical Analysis
+        </div>
+
+        <div class="item">
+          <span class="item-icon">◎</span>
+          Market Updates
+        </div>
+
+        <div class="item">
+          <span class="item-icon">◇</span>
+          Risk Management
+        </div>
+
+        <div class="item">
+          <span class="item-icon">✦</span>
+          Trading Education
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="bottom">
+
+      <div class="bottom-heading">
+        <strong>Become Part Of The Community</strong>
+        <span class="free-tag">FREE TO JOIN</span>
+      </div>
+
+      <a
+        href="https://t.me/+UJ3Mup9g011iMjY1"
+        class="cta"
+        id="joinBtn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        JOIN FREE TELEGRAM CHANNEL <span>→</span>
+      </a>
+
+      <div class="timer">
+        Opening Telegram in <span id="countdown">6</span> seconds
+      </div>
+
+    </section>
 
     <p class="disclaimer">
-      Disclaimer: Content is provided strictly for educational
-      and informational purposes. It is not investment advice
-      or a recommendation to buy or sell any financial instrument.
-      Trading and investing involve financial risk. Always
-      conduct your own research.
+      Disclaimer: This community provides educational and
+      informational content only. Nothing shared constitutes
+      financial or investment advice. Trading involves risk.
+      Always conduct independent research before making
+      financial decisions.
     </p>
 
-    <div class="footer">
-      © 2026 PANKAJ BHARDWAJ • WAY2LAABH
-    </div>
-
   </section>
+
+  <footer class="footer">
+    © 2026 PANKAJ BHARDWAJ
+  </footer>
 
 </main>
 
@@ -453,28 +537,30 @@ h1 span {
 
   const telegramURL = "https://t.me/+UJ3Mup9g011iMjY1";
   const button = document.getElementById("joinBtn");
-  const countdown = document.getElementById("countdown");
+  const counter = document.getElementById("countdown");
 
   let seconds = 6;
   let redirected = false;
 
-  // Subscribe event only when the visitor clicks the CTA
+  // Manual CTA click: Subscribe event
   button.addEventListener("click", function() {
     if (typeof fbq === "function") {
-      fbq('track', 'Subscribe');
+      fbq("track", "Subscribe");
     }
   });
 
-  // Automatic redirect does NOT trigger Subscribe event
-  const interval = setInterval(function() {
+  // Automatic redirect: No Subscribe event
+  const timer = setInterval(function() {
+
     seconds--;
-    countdown.textContent = seconds;
+    counter.textContent = seconds;
 
     if (seconds <= 0 && !redirected) {
       redirected = true;
-      clearInterval(interval);
+      clearInterval(timer);
       window.location.href = telegramURL;
     }
+
   }, 1000);
 
 })();
