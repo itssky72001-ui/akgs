@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080F20">
+<title>Pankaj Bhardwaj | Way2Laabh</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '29539594235682393');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=29539594235682393&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#080F20;
+color:#fff;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:15px;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+width:330px;
+height:330px;
+background:#1264E8;
+filter:blur(150px);
+opacity:.19;
+top:-130px;
+right:-100px;
+pointer-events:none;
+}
+
+body:after{
+content:"";
+position:fixed;
+width:280px;
+height:280px;
+background:#D8A94E;
+filter:blur(150px);
+opacity:.12;
+bottom:-120px;
+left:-100px;
+pointer-events:none;
+}
+
+.main{
+width:100%;
+max-width:430px;
+position:relative;
+z-index:1;
+}
+
+.topline{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:17px;
+}
+
+.brand{
+font-size:12px;
+font-weight:800;
+letter-spacing:2px;
+color:#DDB65D;
+}
+
+.status{
+font-size:10px;
+color:#8DE0BB;
+border:1px solid #275A4C;
+background:#102B27;
+padding:7px 11px;
+border-radius:30px;
+}
+
+.hero{
+background:linear-gradient(145deg,#172D50,#101B31 55%,#111729);
+border:1px solid rgba(125,166,230,.24);
+border-radius:25px;
+padding:24px 20px 20px;
+position:relative;
+overflow:hidden;
+box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+
+.hero:before{
+content:"";
+position:absolute;
+width:190px;
+height:190px;
+border:1px solid rgba(255,255,255,.06);
+border-radius:50%;
+right:-90px;
+top:-90px;
+box-shadow:0 0 0 25px rgba(255,255,255,.025),
+0 0 0 50px rgba(255,255,255,.018);
+}
+
+.profile{
+width:91px;
+height:91px;
+border-radius:50%;
+border:3px solid #DDB65D;
+padding:3px;
+margin:0 auto 13px;
+position:relative;
+}
+
+.profile img{
+width:100%;
+height:100%;
+border-radius:50%;
+object-fit:cover;
+background:#25334B;
+display:block;
+}
+
+.tag{
+text-align:center;
+font-size:9px;
+letter-spacing:2.5px;
+color:#DDB65D;
+font-weight:800;
+margin-bottom:9px;
+}
+
+h1{
+text-align:center;
+font-size:27px;
+line-height:1.16;
+font-weight:900;
+letter-spacing:-.7px;
+}
+
+h1 span{
+color:#E9BE65;
+}
+
+.sub{
+text-align:center;
+font-size:12px;
+line-height:1.65;
+color:#B9C7DA;
+margin:11px auto 18px;
+max-width:310px;
+}
+
+.line{
+height:1px;
+background:linear-gradient(90deg,transparent,#526784,transparent);
+margin-bottom:17px;
+}
+
+.section-label{
+font-size:10px;
+font-weight:800;
+letter-spacing:1.7px;
+color:#E5BD6C;
+margin-bottom:12px;
+}
+
+.learning{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:9px;
+}
+
+.item{
+background:rgba(255,255,255,.055);
+border:1px solid rgba(255,255,255,.08);
+border-radius:12px;
+padding:12px 10px;
+min-height:67px;
+}
+
+.item .symbol{
+color:#E8BC64;
+font-size:17px;
+margin-bottom:5px;
+}
+
+.item h3{
+font-size:11px;
+font-weight:700;
+color:#F2F5FA;
+}
+
+.item p{
+font-size:9px;
+color:#9EADC2;
+margin-top:4px;
+line-height:1.4;
+}
+
+.community{
+margin-top:14px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+background:#0C1628;
+border:1px solid #273D59;
+border-radius:12px;
+padding:12px;
+}
+
+.community strong{
+font-size:11px;
+}
+
+.community small{
+display:block;
+font-size:9px;
+color:#93A5BD;
+margin-top:4px;
+}
+
+.community .icon{
+font-size:22px;
+color:#E6BA61;
+}
+
+.join{
+display:block;
+width:100%;
+text-align:center;
+text-decoration:none;
+margin-top:15px;
+padding:17px 12px;
+border-radius:13px;
+background:linear-gradient(100deg,#F1CB79,#D9A642);
+color:#101827;
+font-size:13px;
+font-weight:900;
+letter-spacing:.6px;
+box-shadow:0 7px 24px rgba(220,170,67,.19);
+transition:.2s;
+}
+
+.join:active{
+transform:scale(.98);
+}
+
+.join small{
+display:block;
+font-size:9px;
+font-weight:600;
+margin-top:5px;
+letter-spacing:.4px;
+}
+
+.footer{
+text-align:center;
+padding:13px 8px 0;
+}
+
+.footer p{
+font-size:9px;
+line-height:1.6;
+color:#8392A9;
+}
+
+.footer-links{
+margin-top:8px;
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.footer-links a{
+color:#B4C0D1;
+font-size:9px;
+text-decoration:none;
+}
+
+@media(max-width:360px){
+body{padding:10px}
+.hero{padding:19px 15px}
+h1{font-size:24px}
+.profile{width:78px;height:78px}
+.item{padding:10px}
+}
+</style>
+</head>
+
+<body>
+<main class="main">
+
+<div class="topline">
+<div class="brand">WAY2LAABH</div>
+<div class="status">● OPEN COMMUNITY</div>
+</div>
+
+<section class="hero">
+
+<div class="profile">
+<img src="https://github.com/itssky72001-ui/Pankajb/releases/download/pankaj/images.1.jpg" alt="Pankaj Bhardwaj">
+</div>
+
+<div class="tag">MARKET KNOWLEDGE • LEARNING • GROWTH</div>
+
+<h1>PANKAJ BHARDWAJ<br>
+<span>WAY2LAABH</span></h1>
+
+<p class="sub">
+Explore financial knowledge, understand market concepts
+and improve your trading awareness through educational
+content and community learning.
+</p>
+
+<div class="line"></div>
+
+<div class="section-label">WHAT YOU CAN EXPLORE</div>
+
+<div class="learning">
+
+<div class="item">
+<div class="symbol">↗</div>
+<h3>Market Insights</h3>
+<p>Understand market movements and concepts.</p>
+</div>
+
+<div class="item">
+<div class="symbol">◈</div>
+<h3>Technical Analysis</h3>
+<p>Explore charts and technical indicators.</p>
+</div>
+
+<div class="item">
+<div class="symbol">⌁</div>
+<h3>Trading Education</h3>
+<p>Learn trading basics and strategies.</p>
+</div>
+
+<div class="item">
+<div class="symbol">◎</div>
+<h3>Risk Awareness</h3>
+<p>Learn discipline and risk management.</p>
+</div>
+
+</div>
+
+<div class="community">
+<div>
+<strong>Learn Together. Grow With Knowledge.</strong>
+<small>Educational updates • Community support</small>
+</div>
+<div class="icon">✦</div>
+</div>
+
+<!-- JOIN BUTTON: SUBSCRIBE FIRES ONLY ON FIRST CLICK -->
+<a class="join"
+href="https://t.me/+UJ3Mup9g011iMjY1"
+target="_blank"
+rel="noopener noreferrer"
+onclick="if(!window.__subscribeFired){window.__subscribeFired=true;if(typeof fbq==='function'){fbq('track','Subscribe');}}">
+JOIN FREE TELEGRAM CHANNEL
+<small>Connect with the learning community →</small>
+</a>
+
+</section>
+
+<footer class="footer">
+<p>
+For educational and informational purposes only.
+Trading involves market risk. No profits or returns
+are guaranteed. Make independent, informed decisions.
+</p>
+
+<div class="footer-links">
+<a href="#" onclick="return false;">Privacy Policy</a>
+<a href="#" onclick="return false;">Terms & Conditions</a>
+</div>
+
+<p style="margin-top:9px">
+© 2026 Pankaj Bhardwaj | Way2Laabh
+</p>
+</footer>
+
+</main>
+</body>
+</html>
