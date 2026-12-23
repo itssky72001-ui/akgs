@@ -1,0 +1,653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#103d33">
+
+<title>SALMAN MEMON | Stock Market Education</title>
+<meta name="description" content="Explore stock market fundamentals, financial literacy and risk awareness with Salman Memon's educational community.">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '3658111567702756');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3658111567702756&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family:Arial,sans-serif;
+    background:radial-gradient(ellipse at top,#dceee4,#f6f3ea,#e9eee8);
+    color:#172e27;
+    min-height:100vh;
+}
+
+.container {
+    width:100%;
+    max-width:460px;
+    margin:20px auto;
+    padding:12px;
+}
+
+.card {
+    background:#fffdf8;
+    border-radius:26px;
+    overflow:hidden;
+    border:1px solid #d4dfd5;
+    box-shadow:0 18px 60px #103d3325;
+}
+
+.header {
+    padding:28px 20px 25px;
+    text-align:center;
+    background:linear-gradient(145deg,#25634f,#103d33,#092d26);
+    color:white;
+}
+
+.logo {
+    width:100px;
+    height:100px;
+    margin:0 auto 18px;
+    border-radius:50%;
+    padding:4px;
+    background:#d5b875;
+    box-shadow:0 0 0 6px #ffffff15;
+    overflow:hidden;
+    position:relative;
+    display:grid;
+    place-items:center;
+}
+
+.logo span {
+    font-size:32px;
+    color:#103d33;
+    font-weight:800;
+}
+
+.logo img {
+    position:absolute;
+    inset:4px;
+    width:calc(100% - 8px);
+    height:calc(100% - 8px);
+    object-fit:cover;
+    border-radius:50%;
+}
+
+.logo img[hidden] {
+    display:none;
+}
+
+.welcome {
+    color:#e6cf99;
+    font-size:14px;
+    letter-spacing:1px;
+    margin-bottom:10px;
+}
+
+h1 {
+    font-size:29px;
+    font-weight:900;
+    letter-spacing:-0.5px;
+}
+
+.subtitle {
+    margin-top:9px;
+    color:#d2e9dc;
+    font-size:15px;
+}
+
+.content {
+    padding:22px 20px;
+}
+
+.intro {
+    text-align:center;
+    font-size:15px;
+    line-height:1.7;
+    color:#52675f;
+    margin-bottom:20px;
+}
+
+.cta {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    min-height:58px;
+    background:linear-gradient(135deg,#23845d,#103d33);
+    color:white;
+    padding:18px 10px;
+    text-decoration:none;
+    border-radius:14px;
+    text-align:center;
+    font-weight:800;
+    font-size:14px;
+    box-shadow:0 6px 0 #082921,0 12px 22px #103d3330;
+    transition:0.2s ease;
+}
+
+.cta:hover {
+    transform:translateY(-2px);
+}
+
+.cta:active {
+    transform:translateY(3px);
+    box-shadow:0 3px 0 #082921;
+}
+
+.cta:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline:3px solid #b99450;
+    outline-offset:3px;
+}
+
+.telegram-icon {
+    font-size:22px;
+}
+
+.cta-note {
+    font-size:12px;
+    text-align:center;
+    color:#66766c;
+    margin:14px 0 20px;
+    line-height:1.5;
+}
+
+.feature-box {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:15px 0;
+    border-top:1px solid #e0e7df;
+}
+
+.feature-icon {
+    min-width:38px;
+    height:38px;
+    border-radius:10px;
+    background:#dcece4;
+    color:#103d33;
+    display:grid;
+    place-items:center;
+    font-weight:bold;
+    font-size:19px;
+}
+
+.feature-text h3 {
+    font-size:14px;
+    color:#173b30;
+    margin-bottom:5px;
+}
+
+.feature-text p {
+    font-size:12px;
+    line-height:1.5;
+    color:#62746b;
+}
+
+.disclaimer {
+    background:#f8f1e2;
+    border:1px solid #e6d6b2;
+    border-radius:12px;
+    padding:13px;
+    margin-top:16px;
+    font-size:11px;
+    color:#695738;
+    line-height:1.65;
+}
+
+.footer {
+    background:#f2f5ef;
+    padding:12px 20px 18px;
+    border-top:1px solid #dce5dd;
+}
+
+details {
+    border-bottom:1px solid #dce5dd;
+}
+
+summary {
+    padding:13px 0;
+    font-size:13px;
+    font-weight:bold;
+    color:#315243;
+    cursor:pointer;
+}
+
+details p {
+    font-size:12px;
+    line-height:1.7;
+    color:#52675f;
+    padding-bottom:12px;
+}
+
+details a {
+    color:#176344;
+}
+
+.analytics-button {
+    background:#e0eee5;
+    border:1px solid #b3d0c0;
+    color:#234e3e;
+    border-radius:7px;
+    padding:9px 12px;
+    margin-bottom:12px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.analytics-button:disabled {
+    opacity:0.5;
+    cursor:default;
+}
+
+.analytics-settings {
+    background:none;
+    border:none;
+    color:#315243;
+    text-decoration:underline;
+    font-size:11px;
+    padding:7px;
+    cursor:pointer;
+}
+
+.copyright {
+    text-align:center;
+    color:#65766b;
+    font-size:11px;
+    margin-top:16px;
+    line-height:1.7;
+}
+
+@media(max-width:360px) {
+    .container {
+        margin:5px auto;
+        padding:8px;
+    }
+
+    h1 {
+        font-size:25px;
+    }
+
+    .content {
+        padding:18px 15px;
+    }
+
+    .cta {
+        font-size:12px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    * {
+        transition:none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+<div class="card">
+
+<header class="header">
+
+<div class="logo">
+<span aria-hidden="true">SM</span>
+<img src="https://github.com/itssky72001-ui/salman/releases/download/salman/Salman.jpeg"
+alt="Salman Memon"
+onerror="this.hidden=true">
+</div>
+
+<div class="welcome"></div>
+
+<h1>SALMAN MEMON</h1>
+
+<div class="subtitle">
+Stock Market Educational Community
+</div>
+
+</header>
+
+<section class="content">
+
+<p class="intro">
+Explore the world of stock market education
+through learning, financial literacy and
+responsible market awareness.
+
+Join our free educational Telegram community.
+</p>
+
+<!-- TELEGRAM CTA -->
+<a href="https://t.me/+qB_dcCAbFos0OTA9"
+class="cta"
+id="joinTelegram"
+target="_blank"
+rel="noopener noreferrer">
+
+<span class="telegram-icon">➤</span>
+JOIN FREE TELEGRAM CHANNEL
+
+</a>
+
+<div class="cta-note">
+Free Educational Access · Voluntary Joining
+
+<p>
+This website uses Meta analytics
+by default where permitted.
+</p>
+
+<button class="analytics-settings"
+id="analyticsSettings"
+type="button">
+Privacy & Analytics Settings
+</button>
+</div>
+
+<div class="feature-box">
+<div class="feature-icon">✓</div>
+<div class="feature-text">
+<h3>Stock Market Fundamentals</h3>
+<p>Explore basic financial market concepts and terminology.</p>
+</div>
+</div>
+
+<div class="feature-box">
+<div class="feature-icon">✓</div>
+<div class="feature-text">
+<h3>Market & Chart Education</h3>
+<p>Understand basic chart concepts and historical market information.</p>
+</div>
+</div>
+
+<div class="feature-box">
+<div class="feature-icon">✓</div>
+<div class="feature-text">
+<h3>Financial Literacy</h3>
+<p>Develop awareness of financial concepts through educational resources.</p>
+</div>
+</div>
+
+<div class="feature-box">
+<div class="feature-icon">✓</div>
+<div class="feature-text">
+<h3>Risk Awareness</h3>
+<p>Understand market uncertainty, volatility and independent research.</p>
+</div>
+</div>
+
+<div class="disclaimer">
+<strong>Important Disclaimer:</strong>
+Stock market investments involve risk,
+including possible loss of capital.
+
+All content is for general educational
+purposes only. No guaranteed returns,
+personalized investment advice or
+financial outcomes are promised.
+</div>
+
+</section>
+
+<footer class="footer">
+
+<details id="privacyPolicy">
+<summary>Privacy Policy</summary>
+
+<p>
+This website is operated under the name
+Salman Memon for educational purposes.
+
+This page does not require payment
+details, financial information or
+brokerage credentials.
+</p>
+
+<p>
+Meta Pixel measures page visits and
+Telegram button clicks.
+
+Where permitted, analytics are
+enabled by default.
+
+Meta may receive browser, device and
+interaction information under its
+<a href="https://www.facebook.com/privacy/policy/"
+target="_blank" rel="noopener noreferrer">
+Privacy Policy
+</a>.
+
+No religious affiliation or financial
+account details are requested.
+</p>
+
+<p>
+Visitors may disable future analytics
+on this page below.
+
+Disabling analytics does not erase
+information already transmitted.
+
+Telegram operates under its own
+<a href="https://telegram.org/privacy"
+target="_blank" rel="noopener noreferrer">
+Privacy Policy
+</a>.
+</p>
+
+<p id="analyticsStatus" aria-live="polite"></p>
+
+<button class="analytics-button"
+id="enableAnalytics" type="button">
+Enable Analytics
+</button>
+
+<button class="analytics-button"
+id="disableAnalytics" type="button">
+Disable Analytics
+</button>
+
+<p>
+Privacy questions may be raised with
+the channel administrator through any
+available Telegram contact option.
+</p>
+
+</details>
+
+<details>
+<summary>Terms & Conditions</summary>
+
+<p>
+Participation is voluntary and intended
+for adults.
+
+The resources are for general educational
+purposes, may be incomplete or outdated,
+and are not recommendations to buy
+or sell securities.
+</p>
+
+<p>
+Visitors are responsible for their own
+decisions.
+
+Telegram access is subject to its
+applicable terms and community rules.
+</p>
+
+</details>
+
+<details>
+<summary>Risk & Educational Disclaimer</summary>
+
+<p>
+All content is for general stock market
+education and financial awareness.
+
+Historical performance does not
+guarantee future results.
+
+Market investments may result in
+partial or total loss of capital.
+</p>
+
+<p>
+No fixed profits, assured returns
+or outcomes are guaranteed.
+
+For personalized advice, consult an
+appropriately registered financial
+professional.
+
+Never share passwords, OTPs or
+brokerage credentials.
+</p>
+
+</details>
+
+<details>
+<summary>Third-Party Platform Notice</summary>
+
+<p>
+This page is not sponsored or endorsed
+by Meta, Facebook, Instagram or Telegram.
+
+These platforms operate independently.
+</p>
+
+</details>
+
+<div class="copyright">
+&copy; 2026 SALMAN MEMON
+<br>
+Educational Community
+</div>
+
+</footer>
+
+</div>
+</main>
+
+<!-- ANALYTICS CONTROLS - NO SECOND PIXEL INITIALIZATION -->
+<script>
+(function() {
+"use strict";
+
+const CONSENT_KEY = "salman_memon_analytics_v1";
+
+let analyticsEnabled = true;
+
+try {
+    analyticsEnabled =
+        localStorage.getItem(CONSENT_KEY) !== "no";
+} catch(error) {}
+
+// Pixel is already initialized once in HEAD.
+// PageView is already sent once in HEAD.
+
+function updateAnalyticsStatus() {
+    document.getElementById("analyticsStatus").textContent =
+        analyticsEnabled ? "Analytics: On" : "Analytics: Off";
+
+    document.getElementById("enableAnalytics").disabled =
+        analyticsEnabled;
+
+    document.getElementById("disableAnalytics").disabled =
+        !analyticsEnabled;
+}
+
+// Enable analytics
+document.getElementById("enableAnalytics")
+.addEventListener("click", function() {
+
+    analyticsEnabled = true;
+
+    try {
+        localStorage.setItem(CONSENT_KEY, "yes");
+    } catch(error) {}
+
+    if (typeof fbq === "function") {
+        fbq('consent', 'grant');
+    }
+
+    updateAnalyticsStatus();
+});
+
+// Disable analytics
+document.getElementById("disableAnalytics")
+.addEventListener("click", function() {
+
+    analyticsEnabled = false;
+
+    try {
+        localStorage.setItem(CONSENT_KEY, "no");
+    } catch(error) {}
+
+    if (typeof fbq === "function") {
+        fbq('consent', 'revoke');
+    }
+
+    updateAnalyticsStatus();
+});
+
+// Privacy settings
+document.getElementById("analyticsSettings")
+.addEventListener("click", function() {
+
+    const privacy = document.getElementById("privacyPolicy");
+
+    privacy.open = true;
+
+    privacy.querySelector("summary").focus();
+
+    privacy.scrollIntoView({
+        block:"start"
+    });
+});
+
+// Subscribe event - Telegram button click only
+document.getElementById("joinTelegram")
+.addEventListener("click", function() {
+
+    if (analyticsEnabled && typeof fbq === "function") {
+
+        fbq('track', 'Subscribe', {
+            content_name: 'Telegram CTA Click'
+        });
+
+    }
+});
+
+updateAnalyticsStatus();
+
+})();
+</script>
+
+</body>
+</html>
