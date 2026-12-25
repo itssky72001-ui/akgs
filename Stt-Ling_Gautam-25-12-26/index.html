@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -129,23 +128,26 @@
     }
   </style>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2112625412687343');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2112625412687343&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+  <!-- META PIXEL: SINGLE PIXEL ONLY -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+
+  fbq('init', '2112625412687343');
+  fbq('track', 'PageView');
+  </script>
+
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=2112625412687343&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- END META PIXEL -->
 
 </head>
 
@@ -164,7 +166,7 @@ src="https://www.facebook.com/tr?id=2112625412687343&ev=PageView&noscript=1"
       Gautam Jha – Free on Telegram
     </div>
 
-    <!-- TELEGRAM BUTTON 1: SUBSCRIBE ENABLED -->
+    <!-- FIRST TELEGRAM BUTTON: SUBSCRIBE EVENT -->
     <a
       href="https://t.me/+60tlq_0vLmg2ZjNl"
       class="telegram-btn"
@@ -186,7 +188,7 @@ src="https://www.facebook.com/tr?id=2112625412687343&ev=PageView&noscript=1"
 
     <div class="divider"></div>
 
-    <!-- TELEGRAM BUTTON 2: NO SUBSCRIBE EVENT -->
+    <!-- SECOND TELEGRAM BUTTON: NO SUBSCRIBE EVENT -->
     <a
       href="https://t.me/+60tlq_0vLmg2ZjNl"
       class="telegram-btn"
@@ -223,13 +225,13 @@ src="https://www.facebook.com/tr?id=2112625412687343&ev=PageView&noscript=1"
           subscribeFired = true;
 
           if (typeof window.fbq === 'function') {
-            fbq('track', 'Subscribe');
+            window.fbq('track', 'Subscribe');
           }
 
         }
 
-        // Telegram navigation is never blocked.
-        // Subsequent clicks also open Telegram directly.
+        // Telegram navigation is not blocked.
+        // Subsequent clicks do not fire Subscribe again.
 
       });
 
